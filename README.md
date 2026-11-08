@@ -1,9 +1,5 @@
 # IW-Grupo20
 
-# Sistema operativo
-.DS_Store
-Thumbs.db
-
 # Frontend (React)
 practicas/frontend/node_modules/
 practicas/frontend/dist/
