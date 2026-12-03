@@ -138,7 +138,7 @@ onBeforeUnmount(() => {
   padding: 28px 32px;
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 899px) {
   .admin-topbar {
     padding-inline: 16px;
   }

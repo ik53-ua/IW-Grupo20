@@ -282,7 +282,7 @@ function handleLogout() {
   background-color: rgba(129, 140, 248, 0.14);
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 899px) {
   .sidebar-backdrop {
     display: block;
     position: fixed;

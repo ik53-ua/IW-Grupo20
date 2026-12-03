@@ -94,7 +94,8 @@ const zone = computed(() => (route.meta.zone as string) || 'Zona Pública')
 }
 
 .placeholder-card__info {
-  display: inline-flex;
+  display: flex;
+  inline-size: fit-content;
   align-items: center;
   gap: 8px;
   padding: 8px 12px;
