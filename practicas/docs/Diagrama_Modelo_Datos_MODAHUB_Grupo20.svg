@@ -1,0 +1,897 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2240 1480" width="2240" height="1480" style="background:#ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif;">
+
+<defs>
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+
+<text x="34" y="40" fill="#111827" font-size="18.5" font-weight="700">Modelo de Datos — MODAHUB · Grupo 20 (Ingeniería Web 2026-27)</text>
+<text x="2206" y="40" text-anchor="end" fill="#4b5563" font-size="11.5">PK: Clave primaria   ·   FK: Clave ajena   ·   UK: Único   ·   campo?: Opcional (NULL)   ·   Línea discontinua: Tabla intermedia N..M</text>
+<line x1="34" y1="53" x2="2206" y2="53" stroke="#cbd5e1" stroke-width="1.2"/>
+
+<path d="M 239.0 360.0 L 239.0 305.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="239" cy="360" r="3.5" fill="#475569"/>
+<circle cx="239" cy="305" r="3.5" fill="#475569"/>
+<path d="M 444.0 130.0 L 485.0 130.0 Q 494.0 130.0 494.0 139.0 L 494.0 733.0 Q 494.0 742.0 503.0 742.0 L 600.0 742.0" fill="none" stroke="#be123c" stroke-width="2.2"/>
+<circle cx="444" cy="130" r="3.5" fill="#be123c"/>
+<circle cx="600" cy="742" r="3.5" fill="#be123c"/>
+<line x1="494" y1="130" x2="600" y2="130" stroke="#be123c" stroke-width="2" stroke-dasharray="5,4"/>
+<circle cx="494" cy="130" r="4" fill="#be123c"/>
+<circle cx="600" cy="130" r="3.5" fill="#be123c"/>
+<path d="M 239.0 587.0 L 239.0 644.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="239" cy="587" r="3.5" fill="#475569"/>
+<circle cx="239" cy="644" r="3.5" fill="#475569"/>
+<path d="M 444.0 378.0 L 519.0 378.0 Q 528.0 378.0 528.0 369.0 L 528.0 216.0 Q 528.0 207.0 537.0 207.0 L 1071.0 207.0 Q 1080.0 207.0 1080.0 198.0 L 1080.0 131.0 Q 1080.0 122.0 1089.0 122.0 L 1170.0 122.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="444" cy="378" r="3.5" fill="#475569"/>
+<circle cx="1170" cy="122" r="3.5" fill="#475569"/>
+<path d="M 444.0 408.0 L 553.0 408.0 Q 562.0 408.0 562.0 399.0 L 562.0 339.0 Q 562.0 330.0 571.0 330.0 L 600.0 330.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="444" cy="408" r="3.5" fill="#475569"/>
+<circle cx="600" cy="330" r="3.5" fill="#475569"/>
+<path d="M 444.0 444.0 L 1710.0 444.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="444" cy="444" r="3.5" fill="#475569"/>
+<circle cx="1710" cy="444" r="3.5" fill="#475569"/>
+<path d="M 444.0 512.0 L 531.0 512.0 Q 540.0 512.0 540.0 521.0 L 540.0 933.0 Q 540.0 942.0 549.0 942.0 L 600.0 942.0" fill="none" stroke="#be123c" stroke-width="2.2"/>
+<circle cx="444" cy="512" r="3.5" fill="#be123c"/>
+<circle cx="600" cy="942" r="3.5" fill="#be123c"/>
+<line x1="540" y1="548" x2="600" y2="548" stroke="#be123c" stroke-width="2" stroke-dasharray="5,4"/>
+<circle cx="540" cy="548" r="4" fill="#be123c"/>
+<circle cx="600" cy="548" r="3.5" fill="#be123c"/>
+<path d="M 444.0 656.0 L 1710.0 656.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="444" cy="656" r="3.5" fill="#475569"/>
+<circle cx="1710" cy="656" r="3.5" fill="#475569"/>
+<path d="M 1170.0 156.0 L 1117.0 156.0 Q 1108.0 156.0 1108.0 165.0 L 1108.0 846.0 Q 1108.0 855.0 1117.0 855.0 L 1256.0 855.0 Q 1265.0 855.0 1265.0 864.0 L 1265.0 895.0" fill="none" stroke="#be123c" stroke-width="2.2"/>
+<circle cx="1170" cy="156" r="3.5" fill="#be123c"/>
+<circle cx="1265" cy="895" r="3.5" fill="#be123c"/>
+<line x1="1108" y1="297" x2="1170" y2="297" stroke="#be123c" stroke-width="2" stroke-dasharray="5,4"/>
+<circle cx="1108" cy="297" r="4" fill="#be123c"/>
+<circle cx="1170" cy="297" r="3.5" fill="#be123c"/>
+<path d="M 1710.0 535.0 L 1655.0 535.0 Q 1646.0 535.0 1646.0 544.0 L 1646.0 846.0 Q 1646.0 855.0 1637.0 855.0 L 1479.0 855.0 Q 1470.0 855.0 1470.0 864.0 L 1470.0 895.0" fill="none" stroke="#be123c" stroke-width="2.2"/>
+<circle cx="1710" cy="535" r="3.5" fill="#be123c"/>
+<circle cx="1470" cy="895" r="3.5" fill="#be123c"/>
+<line x1="1646" y1="535" x2="1585" y2="535" stroke="#be123c" stroke-width="2" stroke-dasharray="5,4"/>
+<circle cx="1646" cy="535" r="4" fill="#be123c"/>
+<circle cx="1585" cy="535" r="3.5" fill="#be123c"/>
+<path d="M 1958.0 380.0 L 1958.0 284.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="1958" cy="380" r="3.5" fill="#475569"/>
+<circle cx="1958" cy="284" r="3.5" fill="#475569"/>
+<path d="M 1958.0 670.0 L 1958.0 760.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="1958" cy="670" r="3.5" fill="#475569"/>
+<circle cx="1958" cy="760" r="3.5" fill="#475569"/>
+<path d="M 812.0 816.0 L 812.0 895.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="812" cy="816" r="3.5" fill="#475569"/>
+<circle cx="812" cy="895" r="3.5" fill="#475569"/>
+<path d="M 1025.0 734.0 L 1049.0 734.0 Q 1058.0 734.0 1058.0 743.0 L 1058.0 785.0 Q 1058.0 794.0 1049.0 794.0 L 1025.0 794.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="1025" cy="734" r="3.5" fill="#475569"/>
+<circle cx="1025" cy="794" r="3.5" fill="#475569"/>
+<path d="M 1025.0 932.0 L 1133.0 932.0 Q 1142.0 932.0 1142.0 923.0 L 1142.0 339.0 Q 1142.0 330.0 1133.0 330.0 L 1025.0 330.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="1025" cy="932" r="3.5" fill="#475569"/>
+<circle cx="1025" cy="330" r="3.5" fill="#475569"/>
+<path d="M 812.0 1227.0 L 812.0 1305.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="812" cy="1227" r="3.5" fill="#475569"/>
+<circle cx="812" cy="1305" r="3.5" fill="#475569"/>
+<path d="M 444.0 1042.0 L 600.0 1042.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="444" cy="1042" r="3.5" fill="#475569"/>
+<circle cx="600" cy="1042" r="3.5" fill="#475569"/>
+<path d="M 444.0 1188.0 L 499.0 1188.0 Q 508.0 1188.0 508.0 1179.0 L 508.0 1139.0 Q 508.0 1130.0 517.0 1130.0 L 600.0 1130.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="444" cy="1188" r="3.5" fill="#475569"/>
+<circle cx="600" cy="1130" r="3.5" fill="#475569"/>
+<path d="M 444.0 1322.0 L 533.0 1322.0 Q 542.0 1322.0 542.0 1313.0 L 542.0 1221.0 Q 542.0 1212.0 551.0 1212.0 L 600.0 1212.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="444" cy="1322" r="3.5" fill="#475569"/>
+<circle cx="600" cy="1212" r="3.5" fill="#475569"/>
+<path d="M 1025.0 995.0 L 1170.0 995.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="1025" cy="995" r="3.5" fill="#475569"/>
+<circle cx="1170" cy="995" r="3.5" fill="#475569"/>
+<path d="M 1310.0 1135.0 L 1310.0 1059.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="1310" cy="1135" r="3.5" fill="#475569"/>
+<circle cx="1310" cy="1059" r="3.5" fill="#475569"/>
+<path d="M 1585.0 1348.0 L 1611.0 1348.0 Q 1620.0 1348.0 1620.0 1339.0 L 1620.0 1107.0 Q 1620.0 1098.0 1611.0 1098.0 L 1479.0 1098.0 Q 1470.0 1098.0 1470.0 1089.0 L 1470.0 1059.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="1585" cy="1348" r="3.5" fill="#475569"/>
+<circle cx="1470" cy="1059" r="3.5" fill="#475569"/>
+<rect x="245.5" y="340.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="263.0" y="352.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="245.5" y="309.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="263.0" y="321.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="177.0" y="323.5" width="52.0" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="203.0" y="336.3" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">emite</text>
+<rect x="447.5" y="108.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="465.0" y="120.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="560.5" y="720.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="578.0" y="732.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..N</text>
+<rect x="445.4" y="266.0" width="97.2" height="18" rx="9" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/><text x="494.0" y="278.8" text-anchor="middle" fill="#9f1239" font-size="10.1" font-weight="700">accede (N..M)</text>
+<rect x="245.5" y="591.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="263.0" y="603.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="245.5" y="624.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="263.0" y="636.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="177.0" y="606.5" width="52.0" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="203.0" y="619.3" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">tiene</text>
+<rect x="447.5" y="356.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="465.0" y="368.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1130.5" y="100.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1148.0" y="112.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..1</text>
+<rect x="784.0" y="198.0" width="52.0" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="810.0" y="210.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">posee</text>
+<rect x="447.5" y="386.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="465.0" y="398.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="560.5" y="308.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="578.0" y="320.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="532.6" y="360.0" width="58.8" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="562.0" y="372.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">escribe</text>
+<rect x="447.5" y="422.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="465.0" y="434.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1670.5" y="422.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1688.0" y="434.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1345.6" y="422.0" width="58.8" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1375.0" y="434.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">realiza</text>
+<rect x="447.5" y="490.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="465.0" y="502.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="560.5" y="920.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="578.0" y="932.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="494.6" y="831.0" width="90.8" height="18" rx="9" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/><text x="540.0" y="843.8" text-anchor="middle" fill="#9f1239" font-size="10.1" font-weight="700">desea (N..M)</text>
+<rect x="447.5" y="634.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="465.0" y="646.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..1</text>
+<rect x="1670.5" y="634.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1688.0" y="646.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1329.6" y="634.0" width="90.8" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1375.0" y="646.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">origen envío</text>
+<rect x="1130.5" y="134.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="1148.0" y="146.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1223.5" y="874.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="1241.0" y="886.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1053.0" y="383.0" width="110.0" height="18" rx="9" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/><text x="1108.0" y="395.8" text-anchor="middle" fill="#9f1239" font-size="10.1" font-weight="700">contiene (N..M)</text>
+<rect x="1670.5" y="513.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="1688.0" y="525.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1476.5" y="874.8" width="35" height="16.5" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/><text x="1494.0" y="886.8" text-anchor="middle" fill="#9f1239" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..N</text>
+<rect x="1594.2" y="731.0" width="103.6" height="18" rx="9" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/><text x="1646.0" y="743.8" text-anchor="middle" fill="#9f1239" font-size="10.1" font-weight="700">incluye (N..M)</text>
+<rect x="1964.5" y="361.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1982.0" y="373.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1964.5" y="288.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1982.0" y="300.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1863.0" y="323.0" width="78.0" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1902.0" y="335.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">pagos TPVV</text>
+<rect x="1964.5" y="674.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1982.0" y="686.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1964.5" y="741.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1982.0" y="753.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..N</text>
+<rect x="1840.2" y="706.0" width="103.6" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1892.0" y="718.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">audita estados</text>
+<rect x="818.5" y="820.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="836.0" y="832.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="818.5" y="875.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="836.0" y="887.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="747.8" y="846.5" width="52.4" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="774.0" y="859.3" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">agrupa</text>
+<rect x="1027.5" y="712.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1045.0" y="724.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..1</text>
+<rect x="1027.5" y="799.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1045.0" y="811.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1025.4" y="755.0" width="65.2" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1058.0" y="767.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">padre de</text>
+<rect x="1027.5" y="910.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1045.0" y="922.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1029.5" y="308.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1047.0" y="320.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1115.8" y="551.0" width="52.4" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1142.0" y="563.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">recibe</text>
+<rect x="818.5" y="1231.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="836.0" y="1243.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="818.5" y="1285.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="836.0" y="1297.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..N</text>
+<rect x="742.6" y="1257.0" width="58.8" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="772.0" y="1269.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">galería</text>
+<rect x="446.5" y="1020.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="464.0" y="1032.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="560.5" y="1020.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="578.0" y="1032.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="486.2" y="1050.0" width="71.6" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="522.0" y="1062.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">clasifica</text>
+<rect x="446.5" y="1166.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="464.0" y="1178.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="560.5" y="1108.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="578.0" y="1120.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="478.6" y="1150.0" width="58.8" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="508.0" y="1162.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">fabrica</text>
+<rect x="446.5" y="1300.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="464.0" y="1312.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="560.5" y="1190.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="578.0" y="1202.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="512.6" y="1259.0" width="58.8" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="542.0" y="1271.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">compone</text>
+<rect x="1027.5" y="973.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1045.0" y="985.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1130.5" y="973.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1148.0" y="985.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..N</text>
+<rect x="1071.3" y="1003.0" width="52.4" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1097.5" y="1015.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">ofrece</text>
+<rect x="1316.5" y="1116.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1334.0" y="1128.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1316.5" y="1063.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1334.0" y="1075.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1252.0" y="1088.0" width="52.0" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1278.0" y="1100.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">color</text>
+<rect x="1587.5" y="1326.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1605.0" y="1338.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">1..1</text>
+<rect x="1476.5" y="1063.8" width="35" height="16.5" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/><text x="1494.0" y="1075.8" text-anchor="middle" fill="#0f172a" font-size="10.2" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">0..N</text>
+<rect x="1594.0" y="1216.0" width="52.0" height="18" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="1620.0" y="1228.8" text-anchor="middle" fill="#334155" font-size="10.1" font-weight="700">talla</text>
+<g filter="url(#shadow)">
+<rect x="34" y="78" width="410" height="227" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<path d="M 34 85 Q 34 78 41 78 L 437 78 Q 444 78 444 85 L 444 110 L 34 110 Z" fill="#1e3a8a"/>
+<text x="46" y="99" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">API_KEY</text>
+<text x="434" y="98" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Interoperabilidad Web Externa</text>
+<rect x="35" y="110" width="408" height="21" fill="#dbeafe"/>
+<line x1="35" y1="131" x2="443" y2="131" stroke="#93c5fd" stroke-width="1"/>
+<rect x="42" y="113" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="54" y="123.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="71" y="124.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="180" y="124.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="124.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1</text>
+<rect x="35" y="131" width="408" height="21" fill="#f8fafc"/>
+<rect x="42" y="134" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="54" y="144.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="71" y="145.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">admin_id</text>
+<text x="180" y="145.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="145.2" text-anchor="end" fill="#64748b" font-size="9.4">→ USUARIO.id (Ej: 1)</text>
+<text x="46" y="166.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre_cliente</text>
+<text x="200" y="166.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(100)</text>
+<text x="435" y="166.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Gimnasio FitUA G08</text>
+<rect x="35" y="173" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="187.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">prefijo</text>
+<text x="180" y="187.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(16)</text>
+<text x="435" y="187.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: mh_live_ / mh_test_</text>
+<rect x="42" y="197" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="54" y="207.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="71" y="208.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">clave_hash</text>
+<text x="180" y="208.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(64)</text>
+<text x="435" y="208.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 9a87f2e1... (SHA-256)</text>
+<rect x="35" y="215" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="229.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">limite_minuto</text>
+<text x="200" y="229.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="229.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 120 (30 sandbox)</text>
+<text x="46" y="250.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">activa</text>
+<text x="180" y="250.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">boolean</text>
+<text x="435" y="250.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: true (revocable)</text>
+<rect x="35" y="257" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="271.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha_creacion</text>
+<text x="200" y="271.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="435" y="271.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-11-20 10:00</text>
+<text x="46" y="292.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">ultimo_uso?</text>
+<text x="200" y="292.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="435" y="292.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-11-30 16:05</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="34" y="360" width="410" height="227" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<path d="M 34 367 Q 34 360 41 360 L 437 360 Q 444 360 444 367 L 444 392 L 34 392 Z" fill="#1e3a8a"/>
+<text x="46" y="381" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">USUARIO</text>
+<text x="434" y="380" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Clientes y Administradores</text>
+<rect x="35" y="392" width="408" height="21" fill="#dbeafe"/>
+<line x1="35" y1="413" x2="443" y2="413" stroke="#93c5fd" stroke-width="1"/>
+<rect x="42" y="395" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="54" y="405.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="71" y="406.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="180" y="406.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="406.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 12</text>
+<rect x="35" y="413" width="408" height="21" fill="#f8fafc"/>
+<rect x="42" y="416" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="54" y="426.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="71" y="427.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">email</text>
+<text x="180" y="427.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(120)</text>
+<text x="435" y="427.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: ana@ejemplo.com</text>
+<text x="46" y="448.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">password_hash</text>
+<text x="200" y="448.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(255)</text>
+<text x="435" y="448.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: $2b$12$x9K... (bcrypt)</text>
+<rect x="35" y="455" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="469.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre</text>
+<text x="180" y="469.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(80)</text>
+<text x="435" y="469.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Ana</text>
+<text x="46" y="490.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">apellidos?</text>
+<text x="180" y="490.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(120)</text>
+<text x="435" y="490.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: García López (NULL)</text>
+<rect x="35" y="497" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="511.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">telefono?</text>
+<text x="180" y="511.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(20)</text>
+<text x="435" y="511.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: +34 612 345 678</text>
+<text x="46" y="532.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">rol</text>
+<text x="180" y="532.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">enum</text>
+<text x="435" y="532.2" text-anchor="end" fill="#64748b" font-size="9.4">CLIENTE | ADMIN</text>
+<rect x="35" y="539" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="553.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">activo</text>
+<text x="180" y="553.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">boolean</text>
+<text x="435" y="553.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: true (false=bloqueo)</text>
+<text x="46" y="574.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha_registro</text>
+<text x="200" y="574.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="435" y="574.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-09-12 18:30</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="34" y="644" width="410" height="269" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<path d="M 34 651 Q 34 644 41 644 L 437 644 Q 444 644 444 651 L 444 676 L 34 676 Z" fill="#1e3a8a"/>
+<text x="46" y="665" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">DIRECCION</text>
+<text x="434" y="664" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Libreta de Envío del Cliente</text>
+<rect x="35" y="676" width="408" height="21" fill="#dbeafe"/>
+<line x1="35" y1="697" x2="443" y2="697" stroke="#93c5fd" stroke-width="1"/>
+<rect x="42" y="679" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="54" y="689.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="71" y="690.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="180" y="690.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="690.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 4</text>
+<rect x="35" y="697" width="408" height="21" fill="#f8fafc"/>
+<rect x="42" y="700" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="54" y="710.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="71" y="711.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">usuario_id</text>
+<text x="180" y="711.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="711.2" text-anchor="end" fill="#64748b" font-size="9.4">→ USUARIO.id (Ej: 12)</text>
+<text x="46" y="732.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">alias</text>
+<text x="180" y="732.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(40)</text>
+<text x="435" y="732.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Casa / Trabajo</text>
+<rect x="35" y="739" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="753.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">destinatario</text>
+<text x="200" y="753.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(120)</text>
+<text x="435" y="753.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Ana García López</text>
+<text x="46" y="774.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">calle</text>
+<text x="180" y="774.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(180)</text>
+<text x="435" y="774.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Av. Naranjos 12, 4B</text>
+<rect x="35" y="781" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="795.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">codigo_postal</text>
+<text x="200" y="795.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(10)</text>
+<text x="435" y="795.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 03001</text>
+<text x="46" y="816.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">ciudad</text>
+<text x="180" y="816.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(80)</text>
+<text x="435" y="816.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Alicante</text>
+<rect x="35" y="823" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="837.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">provincia</text>
+<text x="180" y="837.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(80)</text>
+<text x="435" y="837.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Alicante</text>
+<text x="46" y="858.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">pais</text>
+<text x="180" y="858.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(60)</text>
+<text x="435" y="858.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: España</text>
+<rect x="35" y="865" width="408" height="21" fill="#f8fafc"/>
+<text x="46" y="879.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">telefono</text>
+<text x="180" y="879.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(20)</text>
+<text x="435" y="879.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: +34 612 345 678</text>
+<text x="46" y="900.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">predeterminada</text>
+<text x="200" y="900.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">boolean</text>
+<text x="435" y="900.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: true</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="34" y="990" width="410" height="101" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M 34 997 Q 34 990 41 990 L 437 990 Q 444 990 444 997 L 444 1022 L 34 1022 Z" fill="#334155"/>
+<text x="46" y="1011" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">GENERO</text>
+<text x="434" y="1010" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Auxiliar</text>
+<rect x="35" y="1022" width="408" height="21" fill="#e2e8f0"/>
+<line x1="35" y1="1043" x2="443" y2="1043" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="42" y="1025" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="54" y="1035.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="71" y="1036.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="180" y="1036.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="1036.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1</text>
+<rect x="35" y="1043" width="408" height="21" fill="#f8fafc"/>
+<rect x="42" y="1046" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="54" y="1056.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="71" y="1057.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">codigo</text>
+<text x="180" y="1057.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(15)</text>
+<text x="435" y="1057.2" text-anchor="end" fill="#64748b" font-size="9.4">HOMBRE, MUJER, NINOS, NINAS</text>
+<rect x="42" y="1067" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="54" y="1077.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="71" y="1078.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre</text>
+<text x="180" y="1078.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(40)</text>
+<text x="435" y="1078.2" text-anchor="end" fill="#64748b" font-size="9.4">Hombre, Mujer, Niños, Niñas</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="34" y="1135" width="410" height="101" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M 34 1142 Q 34 1135 41 1135 L 437 1135 Q 444 1135 444 1142 L 444 1167 L 34 1167 Z" fill="#334155"/>
+<text x="46" y="1156" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">MARCA</text>
+<text x="434" y="1155" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Auxiliar</text>
+<rect x="35" y="1167" width="408" height="21" fill="#e2e8f0"/>
+<line x1="35" y1="1188" x2="443" y2="1188" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="42" y="1170" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="54" y="1180.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="71" y="1181.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="180" y="1181.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="1181.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1</text>
+<rect x="35" y="1188" width="408" height="21" fill="#f8fafc"/>
+<rect x="42" y="1191" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="54" y="1201.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="71" y="1202.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre</text>
+<text x="180" y="1202.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(80)</text>
+<text x="435" y="1202.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Levi&#x27;s, Zara, Nike</text>
+<rect x="42" y="1212" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="54" y="1222.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="71" y="1223.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">slug</text>
+<text x="180" y="1223.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(80)</text>
+<text x="435" y="1223.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: levis, zara, nike</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="34" y="1280" width="410" height="80" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M 34 1287 Q 34 1280 41 1280 L 437 1280 Q 444 1280 444 1287 L 444 1312 L 34 1312 Z" fill="#334155"/>
+<text x="46" y="1301" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">MATERIAL</text>
+<text x="434" y="1300" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Auxiliar</text>
+<rect x="35" y="1312" width="408" height="21" fill="#e2e8f0"/>
+<line x1="35" y1="1333" x2="443" y2="1333" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="42" y="1315" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="54" y="1325.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="71" y="1326.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="180" y="1326.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="435" y="1326.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2</text>
+<rect x="35" y="1333" width="408" height="21" fill="#f8fafc"/>
+<rect x="42" y="1336" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="54" y="1346.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="71" y="1347.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre</text>
+<text x="180" y="1347.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(100)</text>
+<text x="435" y="1347.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Algodón 100%, Denim</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="600" y="78" width="425" height="101" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+<path d="M 600 85 Q 600 78 607 78 L 1018 78 Q 1025 78 1025 85 L 1025 110 L 600 110 Z" fill="#be123c"/>
+<text x="612" y="99" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">API_KEY_CATEGORIA</text>
+<text x="1015" y="98" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Intermedia N..M (Permisos)</text>
+<rect x="601" y="110" width="423" height="21" fill="#ffe4e6"/>
+<line x1="601" y1="131" x2="1024" y2="131" stroke="#fda4af" stroke-width="1"/>
+<rect x="608" y="113" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="620" y="123.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="637" y="124.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="746" y="124.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="124.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1</text>
+<rect x="601" y="131" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="134" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="144.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="145.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">api_key_id</text>
+<text x="746" y="145.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="145.2" text-anchor="end" fill="#64748b" font-size="9.4">→ API_KEY.id [UK comp.]</text>
+<rect x="608" y="155" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="165.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="166.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">categoria_id</text>
+<text x="766" y="166.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="166.2" text-anchor="end" fill="#64748b" font-size="9.4">→ CATEGORIA.id [UK comp.]</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="600" y="236" width="425" height="185" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+<path d="M 600 243 Q 600 236 607 236 L 1018 236 Q 1025 236 1025 243 L 1025 268 L 600 268 Z" fill="#6d28d9"/>
+<text x="612" y="257" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">RESENA</text>
+<text x="1015" y="256" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Comentarios Moderados</text>
+<rect x="601" y="268" width="423" height="21" fill="#ede9fe"/>
+<line x1="601" y1="289" x2="1024" y2="289" stroke="#c4b5fd" stroke-width="1"/>
+<rect x="608" y="271" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="620" y="281.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="637" y="282.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="746" y="282.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="282.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 35</text>
+<rect x="601" y="289" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="292" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="302.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="303.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">usuario_id</text>
+<text x="746" y="303.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="303.2" text-anchor="end" fill="#64748b" font-size="9.4">→ USUARIO.id (Ej: 12)</text>
+<rect x="608" y="313" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="323.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="324.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">producto_id</text>
+<text x="766" y="324.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="324.2" text-anchor="end" fill="#64748b" font-size="9.4">→ PRODUCTO.id (Ej: 1024)</text>
+<rect x="601" y="331" width="423" height="21" fill="#f8fafc"/>
+<text x="612" y="345.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">puntuacion</text>
+<text x="746" y="345.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="345.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 5 (rango 1..5)</text>
+<text x="612" y="366.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">comentario</text>
+<text x="746" y="366.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">text</text>
+<text x="1016" y="366.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: &quot;Tejido grueso, talla M OK&quot;</text>
+<rect x="601" y="373" width="423" height="21" fill="#f8fafc"/>
+<text x="612" y="387.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">visible</text>
+<text x="746" y="387.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">boolean</text>
+<text x="1016" y="387.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: true (moderación)</text>
+<text x="612" y="408.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha</text>
+<text x="746" y="408.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="1016" y="408.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-10-18 11:20</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="600" y="476" width="425" height="143" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+<path d="M 600 483 Q 600 476 607 476 L 1018 476 Q 1025 476 1025 483 L 1025 508 L 600 508 Z" fill="#be123c"/>
+<text x="612" y="497" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">DESEO</text>
+<text x="1015" y="496" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Intermedia N..M (Wishlist)</text>
+<rect x="601" y="508" width="423" height="21" fill="#ffe4e6"/>
+<line x1="601" y1="529" x2="1024" y2="529" stroke="#fda4af" stroke-width="1"/>
+<rect x="608" y="511" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="620" y="521.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="637" y="522.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="746" y="522.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="522.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 8</text>
+<rect x="601" y="529" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="532" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="542.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="543.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">usuario_id</text>
+<text x="746" y="543.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="543.2" text-anchor="end" fill="#64748b" font-size="9.4">→ USUARIO.id [UK comp.]</text>
+<rect x="608" y="553" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="563.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="564.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">producto_id</text>
+<text x="766" y="564.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="564.2" text-anchor="end" fill="#64748b" font-size="9.4">→ PRODUCTO.id [UK comp.]</text>
+<rect x="601" y="571" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="574" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="584.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="585.5" fill="#334155" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">variante_id?</text>
+<text x="766" y="585.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="585.2" text-anchor="end" fill="#64748b" font-size="9.4">→ VARIANTE.id (Ej: 41 / NULL)</text>
+<text x="612" y="606.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha</text>
+<text x="746" y="606.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="1016" y="606.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-11-05 20:15</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="600" y="694" width="425" height="122" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M 600 701 Q 600 694 607 694 L 1018 694 Q 1025 694 1025 701 L 1025 726 L 600 726 Z" fill="#334155"/>
+<text x="612" y="715" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">CATEGORIA</text>
+<text x="1015" y="714" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Jerarquía Padre-Hija</text>
+<rect x="601" y="726" width="423" height="21" fill="#e2e8f0"/>
+<line x1="601" y1="747" x2="1024" y2="747" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="608" y="729" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="620" y="739.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="637" y="740.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="746" y="740.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="740.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2</text>
+<rect x="601" y="747" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="750" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="760.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="761.5" fill="#334155" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">padre_id?</text>
+<text x="746" y="761.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="761.2" text-anchor="end" fill="#64748b" font-size="9.4">→ CATEGORIA.id (Ej: 1 / NULL)</text>
+<text x="612" y="782.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre</text>
+<text x="746" y="782.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(80)</text>
+<text x="1016" y="782.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Chaquetas y Cazadoras</text>
+<rect x="601" y="789" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="792" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="620" y="802.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="637" y="803.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">slug</text>
+<text x="746" y="803.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(90)</text>
+<text x="1016" y="803.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: chaquetas-y-cazadoras</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="600" y="895" width="425" height="332" rx="7" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+<path d="M 600 902 Q 600 895 607 895 L 1018 895 Q 1025 895 1025 902 L 1025 927 L 600 927 Z" fill="#0f766e"/>
+<text x="612" y="916" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">PRODUCTO</text>
+<text x="1015" y="915" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Prenda del Catálogo</text>
+<rect x="601" y="927" width="423" height="21" fill="#ccfbf1"/>
+<line x1="601" y1="948" x2="1024" y2="948" stroke="#5eead4" stroke-width="1"/>
+<rect x="608" y="930" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="620" y="940.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="637" y="941.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="746" y="941.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="941.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1024</text>
+<rect x="601" y="948" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="951" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="620" y="961.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="637" y="962.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">referencia</text>
+<text x="746" y="962.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(30)</text>
+<text x="1016" y="962.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: HM-1024</text>
+<rect x="608" y="972" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="982.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="983.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">genero_id</text>
+<text x="746" y="983.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="983.2" text-anchor="end" fill="#64748b" font-size="9.4">→ GENERO.id (Ej: 1)</text>
+<rect x="601" y="990" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="993" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="1003.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="1004.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">categoria_id</text>
+<text x="766" y="1004.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="1004.2" text-anchor="end" fill="#64748b" font-size="9.4">→ CATEGORIA.id (Ej: 2)</text>
+<rect x="608" y="1014" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="1024.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="1025.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">marca_id</text>
+<text x="746" y="1025.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="1025.2" text-anchor="end" fill="#64748b" font-size="9.4">→ MARCA.id (Ej: 1)</text>
+<rect x="601" y="1032" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="1035" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="1045.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="1046.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">material_id</text>
+<text x="766" y="1046.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="1046.2" text-anchor="end" fill="#64748b" font-size="9.4">→ MATERIAL.id (Ej: 2)</text>
+<text x="612" y="1067.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre</text>
+<text x="746" y="1067.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(150)</text>
+<text x="1016" y="1067.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Cazadora Vaquera Rígida</text>
+<rect x="601" y="1074" width="423" height="21" fill="#f8fafc"/>
+<text x="612" y="1088.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">descripcion_corta</text>
+<text x="766" y="1088.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(255)</text>
+<text x="1016" y="1088.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Denim 100% algodón 14oz</text>
+<text x="612" y="1109.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">descripcion_larga</text>
+<text x="766" y="1109.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">text</text>
+<text x="1016" y="1109.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Corte clásico, lavar 30ºC</text>
+<rect x="601" y="1116" width="423" height="21" fill="#f8fafc"/>
+<text x="612" y="1130.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">precio</text>
+<text x="746" y="1130.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">decimal(10,2)</text>
+<text x="1016" y="1130.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 59.99 (EUR IVA incl.)</text>
+<text x="612" y="1151.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">destacado</text>
+<text x="746" y="1151.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">boolean</text>
+<text x="1016" y="1151.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: true (portada)</text>
+<rect x="601" y="1158" width="423" height="21" fill="#f8fafc"/>
+<text x="612" y="1172.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">orden_destacado?</text>
+<text x="766" y="1172.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="1172.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1 (NULL si no destaca)</text>
+<text x="612" y="1193.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">activo</text>
+<text x="746" y="1193.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">boolean</text>
+<text x="1016" y="1193.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: true (visible)</text>
+<rect x="601" y="1200" width="423" height="21" fill="#f8fafc"/>
+<text x="612" y="1214.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha_alta</text>
+<text x="746" y="1214.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="1016" y="1214.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-09-03 09:00</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="600" y="1305" width="425" height="143" rx="7" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+<path d="M 600 1312 Q 600 1305 607 1305 L 1018 1305 Q 1025 1305 1025 1312 L 1025 1337 L 600 1337 Z" fill="#0f766e"/>
+<text x="612" y="1326" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">FOTO_PRODUCTO</text>
+<text x="1015" y="1325" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Galería de Imágenes</text>
+<rect x="601" y="1337" width="423" height="21" fill="#ccfbf1"/>
+<line x1="601" y1="1358" x2="1024" y2="1358" stroke="#5eead4" stroke-width="1"/>
+<rect x="608" y="1340" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="620" y="1350.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="637" y="1351.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="746" y="1351.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="1351.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 210</text>
+<rect x="601" y="1358" width="423" height="21" fill="#f8fafc"/>
+<rect x="608" y="1361" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="620" y="1371.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="637" y="1372.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">producto_id</text>
+<text x="766" y="1372.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="1372.2" text-anchor="end" fill="#64748b" font-size="9.4">→ PRODUCTO.id (Ej: 1024)</text>
+<text x="612" y="1393.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">url</text>
+<text x="746" y="1393.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(255)</text>
+<text x="1016" y="1393.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: /img/HM-1024/main.jpg</text>
+<rect x="601" y="1400" width="423" height="21" fill="#f8fafc"/>
+<text x="612" y="1414.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">principal</text>
+<text x="746" y="1414.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">boolean</text>
+<text x="1016" y="1414.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: true (foto portada)</text>
+<text x="612" y="1435.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">orden</text>
+<text x="746" y="1435.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1016" y="1435.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1 (posición galería)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1170" y="78" width="415" height="101" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+<path d="M 1170 85 Q 1170 78 1177 78 L 1578 78 Q 1585 78 1585 85 L 1585 110 L 1170 110 Z" fill="#6d28d9"/>
+<text x="1182" y="99" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">CARRITO</text>
+<text x="1575" y="98" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Persistente entre sesiones</text>
+<rect x="1171" y="110" width="413" height="21" fill="#ede9fe"/>
+<line x1="1171" y1="131" x2="1584" y2="131" stroke="#c4b5fd" stroke-width="1"/>
+<rect x="1178" y="113" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1190" y="123.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1207" y="124.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1316" y="124.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="124.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 12</text>
+<rect x="1171" y="131" width="413" height="21" fill="#f8fafc"/>
+<rect x="1178" y="134" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="144.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<rect x="1205" y="134" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="1217" y="144.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="1235" y="145.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">usuario_id</text>
+<text x="1320" y="145.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="145.2" text-anchor="end" fill="#64748b" font-size="9.4">→ USUARIO.id (Ej: 12)</text>
+<text x="1182" y="166.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">actualizado</text>
+<text x="1336" y="166.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="1576" y="166.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-11-07 12:04</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1170" y="236" width="415" height="122" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+<path d="M 1170 243 Q 1170 236 1177 236 L 1578 236 Q 1585 236 1585 243 L 1585 268 L 1170 268 Z" fill="#be123c"/>
+<text x="1182" y="257" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">LINEA_CARRITO</text>
+<text x="1575" y="256" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Intermedia N..M</text>
+<rect x="1171" y="268" width="413" height="21" fill="#ffe4e6"/>
+<line x1="1171" y1="289" x2="1584" y2="289" stroke="#fda4af" stroke-width="1"/>
+<rect x="1178" y="271" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1190" y="281.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1207" y="282.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1316" y="282.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="282.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 91</text>
+<rect x="1171" y="289" width="413" height="21" fill="#f8fafc"/>
+<rect x="1178" y="292" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="302.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1207" y="303.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">carrito_id</text>
+<text x="1316" y="303.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="303.2" text-anchor="end" fill="#64748b" font-size="9.4">→ CARRITO.id [UK comp.]</text>
+<rect x="1178" y="313" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="323.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1207" y="324.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">variante_id</text>
+<text x="1336" y="324.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="324.2" text-anchor="end" fill="#64748b" font-size="9.4">→ VARIANTE.id [UK comp.]</text>
+<rect x="1171" y="331" width="413" height="21" fill="#f8fafc"/>
+<text x="1182" y="345.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">cantidad</text>
+<text x="1316" y="345.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="345.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2 (unidades &gt;= 1)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1170" y="468" width="415" height="143" rx="7" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+<path d="M 1170 475 Q 1170 468 1177 468 L 1578 468 Q 1585 468 1585 475 L 1585 500 L 1170 500 Z" fill="#be123c"/>
+<text x="1182" y="489" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">LINEA_PEDIDO</text>
+<text x="1575" y="488" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Intermedia N..M</text>
+<rect x="1171" y="500" width="413" height="21" fill="#ffe4e6"/>
+<line x1="1171" y1="521" x2="1584" y2="521" stroke="#fda4af" stroke-width="1"/>
+<rect x="1178" y="503" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1190" y="513.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1207" y="514.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1316" y="514.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="514.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 304</text>
+<rect x="1171" y="521" width="413" height="21" fill="#f8fafc"/>
+<rect x="1178" y="524" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="534.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1207" y="535.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">pedido_id</text>
+<text x="1316" y="535.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="535.2" text-anchor="end" fill="#64748b" font-size="9.4">→ PEDIDO.id (Ej: 501)</text>
+<rect x="1178" y="545" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="555.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1207" y="556.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">variante_id</text>
+<text x="1336" y="556.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="556.2" text-anchor="end" fill="#64748b" font-size="9.4">→ VARIANTE.id (Ej: 41)</text>
+<rect x="1171" y="563" width="413" height="21" fill="#f8fafc"/>
+<text x="1182" y="577.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">cantidad</text>
+<text x="1316" y="577.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="577.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 1 (unidades &gt;= 1)</text>
+<text x="1182" y="598.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">precio_unitario</text>
+<text x="1336" y="598.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">decimal(10,2)</text>
+<text x="1576" y="598.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 59.99 (snapshot)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1170" y="895" width="415" height="164" rx="7" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+<path d="M 1170 902 Q 1170 895 1177 895 L 1578 895 Q 1585 895 1585 902 L 1585 927 L 1170 927 Z" fill="#0f766e"/>
+<text x="1182" y="916" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">VARIANTE</text>
+<text x="1575" y="915" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Combinación Talla × Color y Stock</text>
+<rect x="1171" y="927" width="413" height="21" fill="#ccfbf1"/>
+<line x1="1171" y1="948" x2="1584" y2="948" stroke="#5eead4" stroke-width="1"/>
+<rect x="1178" y="930" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1190" y="940.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1207" y="941.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1316" y="941.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="941.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 41</text>
+<rect x="1171" y="948" width="413" height="21" fill="#f8fafc"/>
+<rect x="1178" y="951" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="961.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1207" y="962.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">producto_id</text>
+<text x="1336" y="962.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="962.2" text-anchor="end" fill="#64748b" font-size="9.4">→ PRODUCTO.id [UK comp.]</text>
+<rect x="1178" y="972" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="982.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1207" y="983.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">color_id</text>
+<text x="1316" y="983.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="983.2" text-anchor="end" fill="#64748b" font-size="9.4">→ COLOR.id    [UK comp.]</text>
+<rect x="1171" y="990" width="413" height="21" fill="#f8fafc"/>
+<rect x="1178" y="993" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1190" y="1003.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1207" y="1004.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">talla_id</text>
+<text x="1316" y="1004.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="1004.2" text-anchor="end" fill="#64748b" font-size="9.4">→ TALLA.id    [UK comp.]</text>
+<rect x="1178" y="1014" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="1190" y="1024.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="1207" y="1025.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">sku</text>
+<text x="1316" y="1025.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(40)</text>
+<text x="1576" y="1025.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: HM-1024-M-IND</text>
+<rect x="1171" y="1032" width="413" height="21" fill="#f8fafc"/>
+<text x="1182" y="1046.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">stock</text>
+<text x="1316" y="1046.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="1046.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 22 (unidades &gt;= 0)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1170" y="1135" width="415" height="101" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M 1170 1142 Q 1170 1135 1177 1135 L 1578 1135 Q 1585 1135 1585 1142 L 1585 1167 L 1170 1167 Z" fill="#334155"/>
+<text x="1182" y="1156" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">COLOR</text>
+<text x="1575" y="1155" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Auxiliar</text>
+<rect x="1171" y="1167" width="413" height="21" fill="#e2e8f0"/>
+<line x1="1171" y1="1188" x2="1584" y2="1188" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="1178" y="1170" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1190" y="1180.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1207" y="1181.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1316" y="1181.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="1181.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2</text>
+<rect x="1171" y="1188" width="413" height="21" fill="#f8fafc"/>
+<rect x="1178" y="1191" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="1190" y="1201.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="1207" y="1202.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">nombre</text>
+<text x="1316" y="1202.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(50)</text>
+<text x="1576" y="1202.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Azul Índigo, Negro</text>
+<text x="1182" y="1223.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">codigo_hex</text>
+<text x="1316" y="1223.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">char(7)</text>
+<text x="1576" y="1223.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: #1E3A5F</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1170" y="1285" width="415" height="122" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M 1170 1292 Q 1170 1285 1177 1285 L 1578 1285 Q 1585 1285 1585 1292 L 1585 1317 L 1170 1317 Z" fill="#334155"/>
+<text x="1182" y="1306" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">TALLA</text>
+<text x="1575" y="1305" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Tabla Auxiliar</text>
+<rect x="1171" y="1317" width="413" height="21" fill="#e2e8f0"/>
+<line x1="1171" y1="1338" x2="1584" y2="1338" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="1178" y="1320" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1190" y="1330.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1207" y="1331.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1316" y="1331.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="1331.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 3</text>
+<rect x="1171" y="1338" width="413" height="21" fill="#f8fafc"/>
+<rect x="1178" y="1341" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="1190" y="1351.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="1207" y="1352.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">codigo</text>
+<text x="1316" y="1352.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(10)</text>
+<text x="1576" y="1352.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: XS, S, M, L, XL, 10A</text>
+<text x="1182" y="1373.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">etiqueta</text>
+<text x="1316" y="1373.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(40)</text>
+<text x="1576" y="1373.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: M (Medium)</text>
+<rect x="1171" y="1380" width="413" height="21" fill="#f8fafc"/>
+<text x="1182" y="1394.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">orden</text>
+<text x="1316" y="1394.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="1576" y="1394.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 3 (orden selector)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1710" y="78" width="495" height="206" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+<path d="M 1710 85 Q 1710 78 1717 78 L 2198 78 Q 2205 78 2205 85 L 2205 110 L 1710 110 Z" fill="#b45309"/>
+<text x="1722" y="99" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">PAGO</text>
+<text x="2195" y="98" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Transacciones Pasarela TPVV</text>
+<rect x="1711" y="110" width="493" height="21" fill="#fef3c7"/>
+<line x1="1711" y1="131" x2="2204" y2="131" stroke="#fcd34d" stroke-width="1"/>
+<rect x="1718" y="113" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1730" y="123.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1747" y="124.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1880" y="124.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="124.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 77</text>
+<rect x="1711" y="131" width="493" height="21" fill="#f8fafc"/>
+<rect x="1718" y="134" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1730" y="144.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1747" y="145.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">pedido_id</text>
+<text x="1880" y="145.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="145.2" text-anchor="end" fill="#64748b" font-size="9.4">→ PEDIDO.id (Ej: 501)</text>
+<rect x="1718" y="155" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="1730" y="165.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="1747" y="166.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">referencia_tpvv</text>
+<text x="1880" y="166.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(40)</text>
+<text x="2196" y="166.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: TX-992811</text>
+<rect x="1711" y="173" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="187.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">importe</text>
+<text x="1880" y="187.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">decimal(10,2)</text>
+<text x="2196" y="187.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 94.49 (EUR)</text>
+<text x="1722" y="208.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">estado</text>
+<text x="1880" y="208.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">enum</text>
+<text x="2196" y="208.2" text-anchor="end" fill="#64748b" font-size="9.4">PENDIENTE | ACEPTADO | RECHAZADO</text>
+<rect x="1711" y="215" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="229.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">codigo_autorizacion?</text>
+<text x="1880" y="229.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(40)</text>
+<text x="2196" y="229.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: AUTH-88421 (si OK)</text>
+<text x="1722" y="250.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">motivo_rechazo?</text>
+<text x="1880" y="250.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(160)</text>
+<text x="2196" y="250.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Fondos insuf. (si KO)</text>
+<rect x="1711" y="257" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="271.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha</text>
+<text x="1880" y="271.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="2196" y="271.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-11-07 12:06</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1710" y="380" width="495" height="290" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+<path d="M 1710 387 Q 1710 380 1717 380 L 2198 380 Q 2205 380 2205 387 L 2205 412 L 1710 412 Z" fill="#b45309"/>
+<text x="1722" y="401" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">PEDIDO</text>
+<text x="2195" y="400" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Compra y Envío por Paquetería</text>
+<rect x="1711" y="412" width="493" height="21" fill="#fef3c7"/>
+<line x1="1711" y1="433" x2="2204" y2="433" stroke="#fcd34d" stroke-width="1"/>
+<rect x="1718" y="415" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1730" y="425.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1747" y="426.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1880" y="426.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="426.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 501</text>
+<rect x="1711" y="433" width="493" height="21" fill="#f8fafc"/>
+<rect x="1718" y="436" width="24" height="14.5" rx="3" fill="#dcfce7" stroke="#86efac" stroke-width="0.8"/>
+<text x="1730" y="446.5" text-anchor="middle" fill="#166534" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">UK</text>
+<text x="1747" y="447.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">referencia</text>
+<text x="1880" y="447.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(30)</text>
+<text x="2196" y="447.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: ORD-2026-9481</text>
+<rect x="1718" y="457" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1730" y="467.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1747" y="468.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">usuario_id</text>
+<text x="1880" y="468.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="468.2" text-anchor="end" fill="#64748b" font-size="9.4">→ USUARIO.id (Ej: 12)</text>
+<rect x="1711" y="475" width="493" height="21" fill="#f8fafc"/>
+<rect x="1718" y="478" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1730" y="488.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1747" y="489.5" fill="#334155" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">direccion_id?</text>
+<text x="1880" y="489.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="489.2" text-anchor="end" fill="#64748b" font-size="9.4">→ DIRECCION.id (Ej: 4)</text>
+<text x="1722" y="510.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">direccion_envio</text>
+<text x="1880" y="510.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">text</text>
+<text x="2196" y="510.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Av. Naranjos 12, 03001</text>
+<rect x="1711" y="517" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="531.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">estado</text>
+<text x="1880" y="531.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">enum</text>
+<text x="2196" y="531.2" text-anchor="end" fill="#64748b" font-size="8.9">PENDIENTE|PAGADO|EN_PROCESO|SERVIDO|CANCELADO</text>
+<text x="1722" y="552.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">subtotal</text>
+<text x="1880" y="552.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">decimal(10,2)</text>
+<text x="2196" y="552.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 94.49</text>
+<rect x="1711" y="559" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="573.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">gastos_envio</text>
+<text x="1880" y="573.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">decimal(10,2)</text>
+<text x="2196" y="573.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 0.00 (gratis &gt;= 50€)</text>
+<text x="1722" y="594.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">total</text>
+<text x="1880" y="594.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">decimal(10,2)</text>
+<text x="2196" y="594.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 94.49 (cobro TPVV)</text>
+<rect x="1711" y="601" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="615.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">transportista</text>
+<text x="1880" y="615.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(60)</text>
+<text x="2196" y="615.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Seur 24/48h Express</text>
+<text x="1722" y="636.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">codigo_seguimiento?</text>
+<text x="1880" y="636.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(50)</text>
+<text x="2196" y="636.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: SE-9812 (paquetería)</text>
+<rect x="1711" y="643" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="657.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha</text>
+<text x="1880" y="657.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="2196" y="657.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-11-07 12:05</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1710" y="760" width="495" height="206" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+<path d="M 1710 767 Q 1710 760 1717 760 L 2198 760 Q 2205 760 2205 767 L 2205 792 L 1710 792 Z" fill="#b45309"/>
+<text x="1722" y="781" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.3">HISTORIAL_ESTADO</text>
+<text x="2195" y="780" text-anchor="end" fill="#e2e8f0" font-size="10.2" font-weight="500">Trazabilidad y Auditoría</text>
+<rect x="1711" y="792" width="493" height="21" fill="#fef3c7"/>
+<line x1="1711" y1="813" x2="2204" y2="813" stroke="#fcd34d" stroke-width="1"/>
+<rect x="1718" y="795" width="24" height="14.5" rx="3" fill="#fef08a" stroke="#eab308" stroke-width="0.8"/>
+<text x="1730" y="805.5" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">PK</text>
+<text x="1747" y="806.5" fill="#0f172a" font-size="10.8" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace" text-decoration="underline">id</text>
+<text x="1880" y="806.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="806.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 142</text>
+<rect x="1711" y="813" width="493" height="21" fill="#f8fafc"/>
+<rect x="1718" y="816" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1730" y="826.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1747" y="827.5" fill="#0f172a" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">pedido_id</text>
+<text x="1880" y="827.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="827.2" text-anchor="end" fill="#64748b" font-size="9.4">→ PEDIDO.id (Ej: 501)</text>
+<rect x="1718" y="837" width="24" height="14.5" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-width="0.8"/>
+<text x="1730" y="847.5" text-anchor="middle" fill="#1e40af" font-size="9" font-weight="800" font-family="SFMono-Regular, Menlo, Consolas, monospace">FK</text>
+<text x="1747" y="848.5" fill="#334155" font-size="10.8" font-weight="600" font-family="SFMono-Regular, Menlo, Consolas, monospace">admin_id?</text>
+<text x="1880" y="848.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">int</text>
+<text x="2196" y="848.2" text-anchor="end" fill="#64748b" font-size="9.4">→ USUARIO.id (Ej: 1 / NULL)</text>
+<rect x="1711" y="855" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="869.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">estado_anterior?</text>
+<text x="1880" y="869.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">enum</text>
+<text x="2196" y="869.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: PAGADO (NULL al crear)</text>
+<text x="1722" y="890.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">estado_nuevo</text>
+<text x="1880" y="890.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">enum</text>
+<text x="2196" y="890.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: EN_PROCESO (estado_pedido)</text>
+<rect x="1711" y="897" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="911.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">actor</text>
+<text x="1880" y="911.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">varchar(50)</text>
+<text x="2196" y="911.2" text-anchor="end" fill="#64748b" font-size="8.9">Sistema | TPVV | Paquetería | Admin</text>
+<text x="1722" y="932.5" fill="#334155" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">detalle?</text>
+<text x="1880" y="932.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">text</text>
+<text x="2196" y="932.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: Timeout Seur / Reenviado</text>
+<rect x="1711" y="939" width="493" height="21" fill="#f8fafc"/>
+<text x="1722" y="953.5" fill="#0f172a" font-size="10.8" font-weight="500" font-family="SFMono-Regular, Menlo, Consolas, monospace">fecha</text>
+<text x="1880" y="953.2" fill="#0369a1" font-size="9.9" font-family="SFMono-Regular, Menlo, Consolas, monospace">datetime</text>
+<text x="2196" y="953.2" text-anchor="end" fill="#64748b" font-size="9.4">Ej: 2026-11-07 12:06</text>
+</g>
+</svg>

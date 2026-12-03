@@ -1,0 +1,255 @@
+@startuml Modelo_Datos_MODAHUB_Grupo20
+title Modelo de Datos — MODAHUB · Grupo 20 (Ingeniería Web 2026-27)
+hide circle
+skinparam linetype ortho
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam nodesep 75
+skinparam ranksep 85
+skinparam roundcorner 6
+
+class API_KEY {
+  + **id** : int «PK»
+  --
+  # admin_id : int «FK → USUARIO.id»
+  nombre_cliente : varchar(100)
+  prefijo : varchar(16)
+  clave_hash : varchar(64) «UK»
+  limite_minuto : int
+  activa : boolean
+  fecha_creacion : datetime
+  ultimo_uso? : datetime
+}
+
+class API_KEY_CATEGORIA <<Tabla N..M>> {
+  + **id** : int «PK»
+  --
+  # api_key_id : int «FK → API_KEY.id, UK comp.»
+  # categoria_id : int «FK → CATEGORIA.id, UK comp.»
+}
+
+class USUARIO {
+  + **id** : int «PK»
+  --
+  email : varchar(120) «UK»
+  password_hash : varchar(255)
+  nombre : varchar(80)
+  apellidos? : varchar(120)
+  telefono? : varchar(20)
+  rol : enum (CLIENTE | ADMIN)
+  activo : boolean
+  fecha_registro : datetime
+}
+
+class DIRECCION {
+  + **id** : int «PK»
+  --
+  # usuario_id : int «FK → USUARIO.id»
+  alias : varchar(40)
+  destinatario : varchar(120)
+  calle : varchar(180)
+  codigo_postal : varchar(10)
+  ciudad : varchar(80)
+  provincia : varchar(80)
+  pais : varchar(60)
+  telefono : varchar(20)
+  predeterminada : boolean
+}
+
+class CARRITO {
+  + **id** : int «PK»
+  --
+  # usuario_id : int «FK → USUARIO.id, UK»
+  actualizado : datetime
+}
+
+class LINEA_CARRITO <<Tabla N..M>> {
+  + **id** : int «PK»
+  --
+  # carrito_id : int «FK → CARRITO.id, UK comp.»
+  # variante_id : int «FK → VARIANTE.id, UK comp.»
+  cantidad : int
+}
+
+class DESEO <<Tabla N..M>> {
+  + **id** : int «PK»
+  --
+  # usuario_id : int «FK → USUARIO.id, UK comp.»
+  # producto_id : int «FK → PRODUCTO.id, UK comp.»
+  # variante_id? : int «FK → VARIANTE.id»
+  fecha : datetime
+}
+
+class RESENA {
+  + **id** : int «PK»
+  --
+  # usuario_id : int «FK → USUARIO.id»
+  # producto_id : int «FK → PRODUCTO.id»
+  puntuacion : int (1..5)
+  comentario : text
+  visible : boolean
+  fecha : datetime
+}
+
+class GENERO {
+  + **id** : int «PK»
+  --
+  codigo : varchar(15) «UK»
+  nombre : varchar(40) «UK»
+}
+
+class CATEGORIA {
+  + **id** : int «PK»
+  --
+  # padre_id? : int «FK → CATEGORIA.id»
+  nombre : varchar(80)
+  slug : varchar(90) «UK»
+}
+
+class MARCA {
+  + **id** : int «PK»
+  --
+  nombre : varchar(80) «UK»
+  slug : varchar(80) «UK»
+}
+
+class MATERIAL {
+  + **id** : int «PK»
+  --
+  nombre : varchar(100) «UK»
+}
+
+class PRODUCTO {
+  + **id** : int «PK»
+  --
+  referencia : varchar(30) «UK»
+  # genero_id : int «FK → GENERO.id»
+  # categoria_id : int «FK → CATEGORIA.id»
+  # marca_id : int «FK → MARCA.id»
+  # material_id : int «FK → MATERIAL.id»
+  nombre : varchar(150)
+  descripcion_corta : varchar(255)
+  descripcion_larga : text
+  precio : decimal(10,2)
+  destacado : boolean
+  orden_destacado? : int
+  activo : boolean
+  fecha_alta : datetime
+}
+
+class FOTO_PRODUCTO {
+  + **id** : int «PK»
+  --
+  # producto_id : int «FK → PRODUCTO.id»
+  url : varchar(255)
+  principal : boolean
+  orden : int
+}
+
+class COLOR {
+  + **id** : int «PK»
+  --
+  nombre : varchar(50) «UK»
+  codigo_hex : char(7)
+}
+
+class TALLA {
+  + **id** : int «PK»
+  --
+  codigo : varchar(10) «UK»
+  etiqueta : varchar(40)
+  orden : int
+}
+
+class VARIANTE {
+  + **id** : int «PK»
+  --
+  # producto_id : int «FK → PRODUCTO.id, UK comp.»
+  # color_id : int «FK → COLOR.id, UK comp.»
+  # talla_id : int «FK → TALLA.id, UK comp.»
+  sku : varchar(40) «UK»
+  stock : int
+}
+
+class PEDIDO {
+  + **id** : int «PK»
+  --
+  referencia : varchar(30) «UK»
+  # usuario_id : int «FK → USUARIO.id»
+  # direccion_id? : int «FK → DIRECCION.id»
+  direccion_envio : text
+  estado : enum (PENDIENTE|PAGADO|EN_PROCESO|SERVIDO|CANCELADO)
+  subtotal : decimal(10,2)
+  gastos_envio : decimal(10,2)
+  total : decimal(10,2)
+  transportista : varchar(60)
+  codigo_seguimiento? : varchar(50)
+  fecha : datetime
+}
+
+class LINEA_PEDIDO <<Tabla N..M>> {
+  + **id** : int «PK»
+  --
+  # pedido_id : int «FK → PEDIDO.id»
+  # variante_id : int «FK → VARIANTE.id»
+  cantidad : int
+  precio_unitario : decimal(10,2)
+}
+
+class PAGO {
+  + **id** : int «PK»
+  --
+  # pedido_id : int «FK → PEDIDO.id»
+  referencia_tpvv : varchar(40) «UK»
+  importe : decimal(10,2)
+  estado : enum (PENDIENTE|ACEPTADO|RECHAZADO)
+  codigo_autorizacion? : varchar(40)
+  motivo_rechazo? : varchar(160)
+  fecha : datetime
+}
+
+class HISTORIAL_ESTADO {
+  + **id** : int «PK»
+  --
+  # pedido_id : int «FK → PEDIDO.id»
+  # admin_id? : int «FK → USUARIO.id»
+  estado_anterior? : enum (estado_pedido)
+  estado_nuevo : enum (estado_pedido)
+  actor : varchar(50)
+  detalle? : text
+  fecha : datetime
+}
+
+USUARIO "1..1" -- "0..N" API_KEY : emite >
+API_KEY "0..N" -- "1..N" CATEGORIA : accede (N..M)
+(API_KEY, CATEGORIA) .. API_KEY_CATEGORIA
+USUARIO "1..1" -- "0..N" DIRECCION : tiene >
+USUARIO "1..1" -- "0..1" CARRITO : posee >
+USUARIO "1..1" -- "0..N" RESENA : escribe >
+USUARIO "1..1" -- "0..N" PEDIDO : realiza >
+DIRECCION "0..1" -- "0..N" PEDIDO : origen envío >
+
+USUARIO "0..N" -- "0..N" PRODUCTO : guarda deseos (N..M)
+(USUARIO, PRODUCTO) .. DESEO
+
+CARRITO "0..N" -- "0..N" VARIANTE : contiene (N..M)
+(CARRITO, VARIANTE) .. LINEA_CARRITO
+
+PEDIDO "0..N" -- "1..N" VARIANTE : incluye prendas (N..M)
+(PEDIDO, VARIANTE) .. LINEA_PEDIDO
+
+CATEGORIA "0..1" -- "0..N" CATEGORIA : padre de >
+CATEGORIA "1..1" -- "0..N" PRODUCTO : agrupa >
+GENERO "1..1" -- "0..N" PRODUCTO : clasifica >
+MARCA "1..1" -- "0..N" PRODUCTO : fabrica >
+MATERIAL "1..1" -- "0..N" PRODUCTO : compone >
+PRODUCTO "1..1" -- "1..N" FOTO_PRODUCTO : galería >
+PRODUCTO "1..1" -- "0..N" RESENA : recibe >
+PRODUCTO "1..1" -- "1..N" VARIANTE : ofrece >
+COLOR "1..1" -- "0..N" VARIANTE : color >
+TALLA "1..1" -- "0..N" VARIANTE : talla >
+
+PEDIDO "1..1" -- "0..N" PAGO : pagos TPVV >
+PEDIDO "1..1" -- "1..N" HISTORIAL_ESTADO : audita estados >
+
+@enduml
