@@ -6,3 +6,15 @@ export interface AuthUser {
   email: string
   rol: UserRole
 }
+
+export interface ApiError {
+  status: number | null
+  code: string
+  message: string
+  details?: unknown
+}
+
+export interface NavGenre {
+  slug: string
+  label: string
+}
