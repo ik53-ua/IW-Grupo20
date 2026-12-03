@@ -37,20 +37,22 @@ IW-Grupo20/
 
 ## Metodología de Git y Commits
 
-Para trabajar en equipo sin conflictos y mantener trazabilidad total con el tablero Scrum de GitHub, todo el grupo sigue **GitHub Flow + Conventional Commits**.
+Para trabajar en equipo sin conflictos y mantener trazabilidad total con el tablero Scrum de GitHub, todo el grupo sigue **GitFlow simplificado (`main` + `develop`) + Conventional Commits**.
 
-### 1. Ramas (una rama por issue)
-Nunca se trabaja directamente sobre `main`. Al coger una issue del tablero:
-1. Cambia su estado en GitHub Projects de `Unclaimed` a `In Progress` y asígnatela.
-2. Crea una rama actualizada desde `main` con el formato:
-   ```text
-   <tipo>/<numero-issue>-<descripcion-corta>
-   ```
-   **Ejemplos:**
-   - `feat/9-frontend-layout`
-   - `feat/10-auth-jwt`
-   - `fix/14-perfil-direcciones`
-   - `docs/4-api-interoperacion`
+### 1. Ramas principales y de trabajo
+- **`main`**: rama estable de entregas (solo recibe merges desde `develop` al cerrar un sprint o entrega).
+- **`develop`**: rama de integración donde se unen todas las tareas completadas del sprint.
+- **Ramas por issue**: nunca se trabaja directamente sobre `main` ni `develop`. Al coger una issue del tablero:
+  1. Cambia su estado en GitHub Projects de `Unclaimed` a `In Progress` y asígnatela.
+  2. Crea una rama actualizada desde **`develop`** con el formato:
+     ```text
+     <tipo>/<numero-issue>-<descripcion-corta>
+     ```
+     **Ejemplos:**
+     - `feat/9-frontend-layout`
+     - `feat/10-auth-jwt`
+     - `fix/14-perfil-direcciones`
+     - `docs/4-api-interoperacion`
 
 ### 2. Formato de Commits (Conventional Commits)
 Cada commit debe ser **atómico** (un cambio lógico y compilable) y seguir el formato:
@@ -84,9 +86,9 @@ fix(auth): renovar cabecera Authorization al restaurar sesión (#10)
 ```
 
 ### 3. Pull Request y Cierre de Issue
-1. Sube tu rama (`git push -u origin feat/9-frontend-layout`) y abre un **Pull Request** contra `main`.
-2. Incluye en la descripción `Closes #<numero-issue>` para que GitHub cierre la issue automáticamente al hacer merge.
-3. Antes de hacer merge, comprueba que el proyecto compila (`npm run build` en frontend / tests en backend) y que no se suben archivos locales (`.env`, `.DS_Store`, `node_modules/`).
+1. Sube tu rama (`git push -u origin feat/9-frontend-layout`) y abre un **Pull Request** contra **`develop`** (nunca directamente contra `main`).
+2. Referencia la issue en la descripción (`Refs #<numero-issue>` o `Closes #<numero-issue>`), verifica que compila (`npm run build` en frontend / tests en backend) y que no se suben archivos locales (`.env`, `.DS_Store`, `node_modules/`).
+3. Al finalizar el sprint (cuando todo esté integrado y probado en `develop`), se abre un PR de **`develop` → `main`** para cerrar la entrega.
 
 ---
 
