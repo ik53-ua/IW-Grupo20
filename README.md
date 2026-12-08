@@ -32,8 +32,12 @@ IW-Grupo20/
     │   │   ├── api/routes/     # Routers HTTP (salud)
     │   │   ├── core/config.py  # Configuración desde .env
     │   │   ├── db/session.py   # Motor y sesiones de SQLAlchemy + asyncpg
+    │   │   ├── db/base.py      # Base declarativa (convención de nombres)
+    │   │   ├── models/         # Modelos SQLAlchemy (21 entidades)
     │   │   ├── schemas/       # Modelos Pydantic
     │   │   └── main.py        # FastAPI + CORS + Swagger
+    │   ├── alembic/           # Migraciones de la base de datos
+    │   ├── alembic.ini
     │   ├── .env.example
     │   └── requirements.txt
     ├── frontend/              # SPA en Vue 3 + Vite + TypeScript
@@ -86,6 +90,7 @@ Después arranca backend y frontend en dos terminales:
 ```bash
 # Terminal 1
 cd practicas/backend
+alembic upgrade head   # crea/actualiza las tablas (ver «Migraciones»)
 uvicorn app.main:app --reload --port 8000
 
 # Terminal 2
@@ -192,6 +197,31 @@ los `.env.example` correspondientes.
 | Variable             | Valor por defecto | Descripción                                                        |
 | :------------------- | :---------------- | :----------------------------------------------------------------- |
 | `VITE_API_BASE_URL`  | `/api`            | URL base de la API; en desarrollo se resuelve con el proxy de Vite. |
+
+---
+
+## Migraciones de base de datos (Alembic)
+
+Los modelos están en `practicas/backend/app/models/` y siguen el diagrama
+`practicas/docs/modelo-datos.puml` (21 tablas y los ENUM `estado_pedido`, `estado_pago`
+y `rol_usuario`). Alembic usa la misma conexión que la API (variables `POSTGRES_*` del
+`.env`). Con el entorno virtual activado y desde `practicas/backend`:
+
+```bash
+alembic upgrade head        # aplica todas las migraciones pendientes
+alembic current             # muestra la revisión aplicada
+alembic downgrade -1        # deshace la última migración
+alembic check               # comprueba que los modelos y la BD coinciden
+```
+
+Al cambiar un modelo, genera una nueva migración y **revísala** antes de subirla:
+
+```bash
+alembic revision --autogenerate -m "descripcion del cambio"
+```
+
+Si añades un tipo ENUM nuevo, créalo y bórralo explícitamente en la migración, como en
+la migración inicial: autogenerate no lo borra en `downgrade`.
 
 ---
 
