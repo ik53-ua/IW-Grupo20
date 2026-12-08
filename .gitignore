@@ -148,5 +148,18 @@ vite.config.ts.timestamp-*
 # Turbo Repo
 .turbo
 
+# Python (backend FastAPI)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
 .DS_Store
 **/.DS_Store

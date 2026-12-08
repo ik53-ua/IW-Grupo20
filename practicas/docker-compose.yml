@@ -1,0 +1,28 @@
+# PostgreSQL local para el entorno de desarrollo de MODAHUB.
+# Uso: docker compose -f practicas/docker-compose.yml up -d
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: modahub-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-modahub}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-modahub}
+      POSTGRES_DB: ${POSTGRES_DB:-modahub}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - modahub_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER:-modahub} -d ${POSTGRES_DB:-modahub}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+volumes:
+  modahub_pgdata:

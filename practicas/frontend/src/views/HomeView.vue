@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import { RouterLink, useRouter } from 'vue-router'
 import { ArrowRight, Search, ShieldCheck, Sparkles, UserCheck } from 'lucide-vue-next'
+import HealthStatus from '@/components/common/HealthStatus.vue'
 import { useAuthStore } from '@/stores/auth'
 import { useUiStore } from '@/stores/ui'
 
@@ -136,6 +137,8 @@ function triggerDemoError() {
         <button type="button" class="dev-btn" @click="triggerDemoError">Probar Error</button>
       </div>
     </div>
+
+    <HealthStatus class="home-health" />
   </section>
 </template>
 
@@ -362,6 +365,10 @@ function triggerDemoError() {
 
 .dev-btn--primary:hover {
   background-color: var(--color-primary-hover);
+}
+
+.home-health {
+  margin-block-start: 28px;
 }
 
 @media (max-width: 640px) {

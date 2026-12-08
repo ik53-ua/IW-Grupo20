@@ -13,8 +13,9 @@ Contiene los ejercicios de teoría y la práctica de la segunda parte: **MODAHUB
 | Capa | Tecnología |
 | :--- | :--- |
 | **Frontend** | Vue 3 + Vite + TypeScript + Vue Router + Pinia + Axios |
-| **Backend** | Python + FastAPI + SQLAlchemy + Alembic |
-| **Base de datos** | PostgreSQL |
+| **Backend** | Python + FastAPI + SQLAlchemy (async) + Uvicorn |
+| **Base de datos** | PostgreSQL 16 |
+| **Entorno local** | Docker Compose (PostgreSQL) |
 | **Diseño** | Figma (27 pantallas) → tokens en `practicas/frontend/DESIGN.md` |
 
 ---
@@ -26,12 +27,204 @@ IW-Grupo20/
 ├── README.md                  # Guía del proyecto y metodología de Git/commits
 ├── teoria/                    # Ejercicios de la parte de teoría
 └── practicas/
-    ├── backend/               # API REST (FastAPI + SQLAlchemy + Alembic)
+    ├── backend/               # API REST (FastAPI + SQLAlchemy async)
+    │   ├── app/
+    │   │   ├── api/routes/     # Routers HTTP (salud)
+    │   │   ├── core/config.py  # Configuración desde .env
+    │   │   ├── db/session.py   # Motor y sesiones de SQLAlchemy + asyncpg
+    │   │   ├── schemas/       # Modelos Pydantic
+    │   │   └── main.py        # FastAPI + CORS + Swagger
+    │   ├── .env.example
+    │   └── requirements.txt
     ├── frontend/              # SPA en Vue 3 + Vite + TypeScript
     │   ├── DESIGN.md          # Sistema de diseño oficial extraído de Figma
-    │   └── src/               # Layouts, vistas, rutas, stores, servicios HTTP y tokens CSS
-    └── docs/                  # Documentación técnica (API, modelo de datos, etc.)
+    │   ├── src/               # Layouts, vistas, rutas, stores, servicios HTTP y tokens CSS
+    │   └── .env.example
+    ├── docs/                  # Documentación técnica (API, modelo de datos, etc.)
+    ├── scripts/               # Automatización del entorno (setup.ps1 / setup.sh)
+    └── docker-compose.yml     # PostgreSQL para desarrollo
 ```
+
+---
+
+## Requisitos previos
+
+- **Python 3.11+** y `pip`.
+- **Node.js 20.19+** (o 22.12+) y `npm`.
+- **Docker** con Docker Compose, o una instancia local de **PostgreSQL 16**.
+- Git.
+
+> En Windows, si `python` abre la Microsoft Store, instala Python desde
+> [python.org](https://www.python.org/downloads/) y marca «Add python.exe to PATH».
+
+---
+
+## Puesta en marcha automatizada
+
+El script de configuración deja el entorno listo para cualquier persona que clone el
+repositorio: levanta PostgreSQL con Docker Compose, crea el entorno virtual del backend,
+instala las dependencias de backend y frontend y genera los `.env` a partir de los
+`.env.example` (sin sobrescribir los que ya existan).
+
+**Windows (PowerShell):**
+
+```powershell
+.\practicas\scripts\setup.ps1
+```
+
+**macOS / Linux:**
+
+```bash
+bash practicas/scripts/setup.sh
+```
+
+Opciones disponibles: `-SkipDatabase`, `-SkipBackend` y `-SkipFrontend` en PowerShell;
+`--skip-database`, `--skip-backend` y `--skip-frontend` en Bash.
+
+Después arranca backend y frontend en dos terminales:
+
+```bash
+# Terminal 1
+cd practicas/backend
+uvicorn app.main:app --reload --port 8000
+
+# Terminal 2
+cd practicas/frontend
+npm run dev
+```
+
+- Frontend: <http://localhost:5173>
+- Swagger: <http://localhost:8000/docs>
+- Salud del backend: <http://localhost:8000/api/health>
+
+---
+
+## Arranque manual (paso a paso)
+
+### 1. Base de datos PostgreSQL
+
+Desde la raíz del repositorio:
+
+```bash
+docker compose -f practicas/docker-compose.yml up -d
+docker compose -f practicas/docker-compose.yml ps
+```
+
+El contenedor se llama `modahub-postgres`, expone el puerto `5432` y crea la base de
+datos `modahub` con usuario y contraseña `modahub`. Los datos se conservan en el volumen
+`modahub_pgdata`.
+
+<details>
+<summary>Alternativa: PostgreSQL instalado en local</summary>
+
+Crea el usuario y la base de datos con las mismas credenciales:
+
+```sql
+CREATE USER modahub WITH PASSWORD 'modahub';
+CREATE DATABASE modahub OWNER modahub;
+```
+
+Si tu PostgreSQL local usa otro puerto, ajústalo en `practicas/backend/.env`.
+</details>
+
+### 2. Backend FastAPI
+
+```powershell
+cd practicas/backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+Copy-Item .env.example .env
+uvicorn app.main:app --reload --port 8000
+```
+
+En macOS/Linux:
+
+```bash
+cd practicas/backend
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+uvicorn app.main:app --reload --port 8000
+```
+
+### 3. Frontend Vue
+
+```powershell
+cd practicas/frontend
+npm install
+Copy-Item .env.example .env
+npm run dev
+```
+
+En macOS/Linux usa `cp .env.example .env`. La aplicación queda en
+<http://localhost:5173>.
+
+El frontend usa `VITE_API_BASE_URL=/api` por defecto y el proxy de Vite redirige
+`/api` a `http://localhost:8000` durante el desarrollo, por lo que no hace falta CORS
+en local. La comprobación de salud está integrada en la Home («Estado del entorno»).
+
+---
+
+## Variables de entorno
+
+Los archivos `.env` no se suben al repositorio (están en `.gitignore`); se copian desde
+los `.env.example` correspondientes.
+
+### Backend (`practicas/backend/.env`)
+
+| Variable                | Valor por defecto                          | Descripción                              |
+| :---------------------- | :----------------------------------------- | :--------------------------------------- |
+| `APP_NAME`              | `MODAHUB API`                              | Nombre mostrado en Swagger.               |
+| `APP_VERSION`           | `0.1.0`                                    | Versión de la API.                       |
+| `ENVIRONMENT`           | `development`                              | Entorno de ejecución.                    |
+| `DEBUG`                 | `false`                                    | Activa el eco SQL de SQLAlchemy.          |
+| `POSTGRES_USER`         | `modahub`                                  | Usuario de PostgreSQL.                   |
+| `POSTGRES_PASSWORD`     | `modahub`                                  | Contraseña de PostgreSQL.                 |
+| `POSTGRES_HOST`         | `localhost`                                | Host de la base de datos.                |
+| `POSTGRES_PORT`         | `5432`                                     | Puerto de la base de datos.              |
+| `POSTGRES_DB`           | `modahub`                                  | Nombre de la base de datos.              |
+| `BACKEND_CORS_ORIGINS`   | `["http://localhost:5173","http://127.0.0.1:5173"]` | Orígenes permitidos (JSON).     |
+
+### Frontend (`practicas/frontend/.env`)
+
+| Variable             | Valor por defecto | Descripción                                                        |
+| :------------------- | :---------------- | :----------------------------------------------------------------- |
+| `VITE_API_BASE_URL`  | `/api`            | URL base de la API; en desarrollo se resuelve con el proxy de Vite. |
+
+---
+
+## Endpoints disponibles
+
+| Método | Ruta            | Descripción                                             |
+| :----- | :-------------- | :------------------------------------------------------ |
+| GET    | `/`             | Redirige a la documentación interactiva.                 |
+| GET    | `/docs`         | Swagger UI de FastAPI.                                   |
+| GET    | `/redoc`        | Documentación alternativa (ReDoc).                       |
+| GET    | `/openapi.json` | Esquema OpenAPI de la API.                                |
+| GET    | `/api/health`   | Estado de la API y de la conexión con PostgreSQL.         |
+
+`/api/health` devuelve `200` con `status: ok` y `database: ok` si todo funciona, o
+`503` con `status: degraded` y `database: error` si PostgreSQL no responde.
+
+---
+
+## Verificación rápida
+
+```bash
+# Base de datos levantada y sana
+docker compose -f practicas/docker-compose.yml ps
+
+# Backend (con uvicorn en marcha)
+curl http://localhost:8000/api/health
+
+# Frontend: comprobación de tipos + build de producción
+cd practicas/frontend
+npm run build
+```
+
+También puedes abrir <http://localhost:8000/docs> y ejecutar el endpoint desde Swagger.
 
 ---
 
@@ -40,6 +233,7 @@ IW-Grupo20/
 Para trabajar en equipo sin conflictos y mantener trazabilidad total con el tablero Scrum de GitHub, todo el grupo sigue **GitFlow simplificado (`main` + `develop`) + Conventional Commits**.
 
 ### 1. Ramas principales y de trabajo
+
 - **`main`**: rama estable de entregas (solo recibe merges desde `develop` al cerrar un sprint o entrega).
 - **`develop`**: rama de integración donde se unen todas las tareas completadas del sprint.
 - **Ramas por issue**: nunca se trabaja directamente sobre `main` ni `develop`. Al coger una issue del tablero:
@@ -55,6 +249,7 @@ Para trabajar en equipo sin conflictos y mantener trazabilidad total con el tabl
      - `docs/4-api-interoperacion`
 
 ### 2. Formato de Commits (Conventional Commits)
+
 Cada commit debe ser **atómico** (un cambio lógico y compilable) y seguir el formato:
 
 ```text
@@ -62,6 +257,7 @@ Cada commit debe ser **atómico** (un cambio lógico y compilable) y seguir el f
 ```
 
 #### Tipos permitidos
+
 | Tipo | Cuándo usarlo |
 | :--- | :--- |
 | `feat` | Nueva funcionalidad visible para el usuario o endpoint nuevo |
@@ -73,9 +269,11 @@ Cada commit debe ser **atómico** (un cambio lógico y compilable) y seguir el f
 | `test` | Creación o actualización de pruebas unitarias / integración |
 
 #### Ámbitos (`scope`) recomendados
+
 `repo`, `frontend`, `backend`, `bd`, `auth`, `catalogo`, `cliente`, `backoffice`, `checkout`, `api`
 
 #### Ejemplos correctos
+
 ```bash
 docs(repo): documentar proyecto y metodología de commits en README
 docs(frontend): añadir DESIGN.md extraído de los mockups de Figma
@@ -86,23 +284,34 @@ fix(auth): renovar cabecera Authorization al restaurar sesión (#10)
 ```
 
 ### 3. Pull Request y Cierre de Issue
+
 1. Sube tu rama (`git push -u origin feat/9-frontend-layout`) y abre un **Pull Request** contra **`develop`** (nunca directamente contra `main`).
 2. Referencia la issue en la descripción (`Refs #<numero-issue>` o `Closes #<numero-issue>`), verifica que compila (`npm run build` en frontend / tests en backend) y que no se suben archivos locales (`.env`, `.DS_Store`, `node_modules/`).
 3. Al finalizar el sprint (cuando todo esté integrado y probado en `develop`), se abre un PR de **`develop` → `main`** para cerrar la entrega.
 
 ---
 
-## Arranque rápido del Frontend
+## Solución de problemas
 
-```bash
-cd practicas/frontend
-cp .env.example .env
-npm install
-npm run dev
-```
+- **`python` no se reconoce en Windows**: instala Python y añádelo al `PATH`, o usa el
+  lanzador `py -3`.
+- **PowerShell bloquea `Activate.ps1`**: ejecuta
+  `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` en esa terminal y vuelve
+  a activar el entorno virtual.
+- **El puerto 5432 está ocupado**: crea `practicas/.env` con `POSTGRES_PORT=5435`
+  (Docker Compose lo lee automáticamente) y ajusta `POSTGRES_PORT` en
+  `practicas/backend/.env`.
+- **`/api/health` devuelve `database: error`**: comprueba que el contenedor está
+  levantado (`docker compose ... ps`), que las credenciales coinciden y que
+  `POSTGRES_HOST=localhost`.
+- **Error de CORS en el navegador**: añade el origen exacto del frontend a
+  `BACKEND_CORS_ORIGINS` (formato JSON) y reinicia el backend.
+- **El frontend indica «Backend no disponible»**: revisa que el backend escucha en el
+  puerto 8000 y que el proxy de Vite (o `VITE_API_BASE_URL`) apunta a esa URL.
 
-Compilación de comprobación (TypeScript + Vite):
+---
 
-```bash
-npm run build
-```
+## Documentación del proyecto
+
+En `practicas/docs/` se encuentran la documentación de la API de interoperación, el
+diagrama del modelo de datos y el documento técnico del proyecto MODAHUB.
