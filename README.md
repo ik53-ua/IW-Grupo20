@@ -223,6 +223,66 @@ alembic revision --autogenerate -m "descripcion del cambio"
 Si añades un tipo ENUM nuevo, créalo y bórralo explícitamente en la migración, como en
 la migración inicial: autogenerate no lo borra en `downgrade`.
 
+## Datos iniciales para desarrollo y pruebas
+
+Con PostgreSQL levantado y el entorno virtual activado, ejecuta desde `practicas/backend`:
+
+```bash
+python -m pip install -r requirements.txt
+python -m alembic upgrade head
+python -m app.db.seed
+python -m app.db.seed  # repetir para comprobar la idempotencia
+```
+
+La carga usa la configuración `POSTGRES_*` del backend y requiere que
+`ENVIRONMENT` sea `development` (valor predeterminado), `test` o `testing`.
+Inserta las filas que faltan en una única transacción y conserva las ediciones
+locales de las filas existentes, incluidos el stock y las contraseñas.
+
+En una base recién migrada quedan cuatro géneros (Hombre, Mujer, Niños y Niñas),
+siete categorías (cuatro subcategorías), tres marcas, seis colores con hexadecimal,
+nueve tallas y cuatro materiales. El catálogo incluye cuatro prendas, tres destacadas,
+cinco fotos locales y dieciséis variantes, dos de ellas agotadas.
+
+| Cuenta de prueba | Rol |
+| :--- | :--- |
+| `admin@modahub.test` | `ADMIN` |
+| `lucia@modahub.test` | `CLIENTE` |
+| `marcos@modahub.test` | `CLIENTE` |
+
+La contraseña inicial de estas cuentas de prueba es `ModahubDemo2026!` y
+se guarda como hash Argon2id. La clave local `mh_test_iw2026_g20_sandbox`
+se guarda como hash SHA-256, tiene un límite de 30 peticiones por minuto y
+queda vinculada a `chaquetas-y-cazadoras` y `camisas`.
+
+Para comprobar la carga con PostgreSQL en Docker, abre una consola SQL desde la raíz:
+
+```bash
+docker compose -f practicas/docker-compose.yml exec postgres psql -U modahub -d modahub
+```
+
+```sql
+SELECT p.referencia, p.destacado, count(v.id) AS variantes,
+       count(*) FILTER (WHERE v.stock = 0) AS agotadas
+FROM producto p
+JOIN variante v ON v.producto_id = p.id
+WHERE p.referencia LIKE 'DEMO-%'
+GROUP BY p.referencia, p.destacado
+ORDER BY p.referencia;
+
+SELECT u.email AS administrador, c.slug AS categoria
+FROM api_key k
+JOIN usuario u ON u.id = k.admin_id
+JOIN api_key_categoria a ON a.api_key_id = k.id
+JOIN categoria c ON c.id = a.categoria_id
+WHERE k.clave_hash = encode(sha256(convert_to('mh_test_iw2026_g20_sandbox', 'UTF8')), 'hex')
+ORDER BY c.slug;
+```
+
+Con Vite en marcha también puedes abrir
+<http://localhost:5173/seed/catalogo/cazadora-cabo.jpg>. En esta rama, los endpoints
+de catálogo, autenticación e interoperabilidad están pendientes de sus respectivas issues.
+
 ---
 
 ## Endpoints disponibles
