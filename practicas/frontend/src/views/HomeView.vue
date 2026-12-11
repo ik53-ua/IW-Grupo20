@@ -25,6 +25,8 @@ const filterOptions = ref<QuickFiltersResponse>({
   colores: [],
   marcas: [],
   materiales: [],
+  categorias: [],
+  precio_maximo: 0,
 })
 
 const featuredProducts = ref<FeaturedProduct[]>([])

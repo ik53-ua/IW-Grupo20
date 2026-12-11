@@ -16,6 +16,7 @@ declare module 'vue-router' {
 const PublicLayout = () => import('@/layouts/PublicLayout.vue')
 const AdminLayout = () => import('@/layouts/AdminLayout.vue')
 const PlaceholderView = () => import('@/views/PlaceholderView.vue')
+const CatalogView = () => import('@/views/CatalogView.vue')
 
 const routes: RouteRecordRaw[] = [
   {
@@ -31,7 +32,7 @@ const routes: RouteRecordRaw[] = [
       {
         path: 'catalogo',
         name: 'catalog',
-        component: PlaceholderView,
+        component: CatalogView,
         meta: {
           title: 'Catálogo de Prendas',
           description: 'Navegación, búsqueda flexible, filtros por marca/talla/color/precio, ordenación y paginación.',
@@ -42,7 +43,7 @@ const routes: RouteRecordRaw[] = [
       {
         path: 'catalogo/:genero',
         name: 'catalog-genre',
-        component: PlaceholderView,
+        component: CatalogView,
         meta: {
           title: 'Catálogo por Género',
           description: 'Listado filtrado por género y categoría con migas de pan y autocompletado.',
@@ -265,7 +266,10 @@ const routes: RouteRecordRaw[] = [
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes,
-  scrollBehavior() {
+  scrollBehavior(to, from, savedPosition) {
+    if (savedPosition) return savedPosition
+    const isCatalog = to.name === 'catalog' || to.name === 'catalog-genre'
+    if (isCatalog && to.path === from.path && to.query.page === from.query.page) return false
     return { top: 0 }
   },
 })
