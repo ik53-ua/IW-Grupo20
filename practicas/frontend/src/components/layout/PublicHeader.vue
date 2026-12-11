@@ -78,10 +78,10 @@ function onDialogBackdropClick(event: MouseEvent) {
   }
 }
 
-function handleLogout() {
-  authStore.clearSession()
+async function handleLogout() {
   isAccountMenuOpen.value = false
   closeMobileMenu()
+  await authStore.logout()
   router.push({ name: 'home' })
 }
 </script>

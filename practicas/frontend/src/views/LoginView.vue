@@ -3,25 +3,30 @@ import { ref } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { Lock, Mail } from 'lucide-vue-next'
 import { useAuthStore } from '@/stores/auth'
+import type { ApiError } from '@/types'
 
 const route = useRoute()
 const router = useRouter()
 const authStore = useAuthStore()
 
-const isDev = import.meta.env.DEV
 const email = ref('')
 const password = ref('')
+const loading = ref(false)
+const errorMessage = ref('')
 
-function handlePreviewLogin(role: 'CLIENTE' | 'ADMIN') {
-  authStore.setSession(`preview-jwt-${role.toLowerCase()}`, {
-    id: role === 'ADMIN' ? 1 : 2,
-    nombre: role === 'ADMIN' ? 'Grupo 20 Admin' : 'Cliente Demo',
-    email: role === 'ADMIN' ? 'admin@modahub.es' : 'cliente@modahub.es',
-    rol: role,
-  })
-  authStore.setCounts({ wishlist: 3, cart: 2 })
-  const redirect = typeof route.query.redirect === 'string' ? route.query.redirect : '/'
-  router.push(redirect)
+async function handleLogin() {
+  errorMessage.value = ''
+  loading.value = true
+
+  try {
+    await authStore.login(email.value.trim(), password.value)
+    const redirect = typeof route.query.redirect === 'string' ? route.query.redirect : '/'
+    await router.push(redirect)
+  } catch (error) {
+    errorMessage.value = (error as ApiError).message || 'No se pudo iniciar sesión.'
+  } finally {
+    loading.value = false
+  }
 }
 </script>
 
@@ -33,7 +38,7 @@ function handlePreviewLogin(role: 'CLIENTE' | 'ADMIN') {
         Accede a tu cuenta MODAHUB para gestionar tu carrito, lista de deseos y pedidos.
       </p>
 
-      <form class="auth-form" @submit.prevent="handlePreviewLogin('CLIENTE')">
+      <form class="auth-form" @submit.prevent="handleLogin">
         <label class="auth-field">
           <span class="auth-field__label">Correo electrónico</span>
           <div class="auth-field__box">
@@ -43,6 +48,7 @@ function handlePreviewLogin(role: 'CLIENTE' | 'ADMIN') {
               type="email"
               placeholder="cliente@modahub.es"
               autocomplete="email"
+              required
             />
           </div>
         </label>
@@ -56,24 +62,17 @@ function handlePreviewLogin(role: 'CLIENTE' | 'ADMIN') {
               type="password"
               placeholder="••••••••"
               autocomplete="current-password"
+              required
             />
           </div>
         </label>
 
-        <button type="submit" class="auth-submit">Entrar</button>
-      </form>
+        <p v-if="errorMessage" class="auth-error" role="alert">{{ errorMessage }}</p>
 
-      <div v-if="isDev" class="auth-dev">
-        <p class="auth-dev__label">Vista previa local (Issue #9 · antes de conectar JWT en #10):</p>
-        <div class="auth-dev__actions">
-          <button type="button" class="auth-dev__btn" @click="handlePreviewLogin('CLIENTE')">
-            Simular Cliente
-          </button>
-          <button type="button" class="auth-dev__btn" @click="handlePreviewLogin('ADMIN')">
-            Simular Admin
-          </button>
-        </div>
-      </div>
+        <button type="submit" class="auth-submit" :disabled="loading">
+          {{ loading ? 'Entrando…' : 'Entrar' }}
+        </button>
+      </form>
 
       <p class="auth-card__footer">
         ¿No tienes cuenta?
@@ -166,44 +165,24 @@ function handlePreviewLogin(role: 'CLIENTE' | 'ADMIN') {
   cursor: pointer;
 }
 
-.auth-submit:hover {
+.auth-submit:hover:not(:disabled) {
   background-color: var(--color-primary-hover);
 }
 
-.auth-dev {
-  margin-block-start: 20px;
-  padding: 12px;
+.auth-submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.auth-error {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid #fecaca;
   border-radius: var(--radius-md);
-  background-color: var(--color-primary-tint);
-  border: 1px solid var(--color-primary-soft);
-}
-
-.auth-dev__label {
-  margin: 0 0 8px;
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--color-primary-hover);
-}
-
-.auth-dev__actions {
-  display: flex;
-  gap: 8px;
-}
-
-.auth-dev__btn {
-  flex: 1;
-  padding: 7px 10px;
-  border: 1px solid var(--color-primary-soft);
-  border-radius: var(--radius-sm);
-  background-color: #ffffff;
-  color: var(--color-primary-hover);
   font-size: 12px;
   font-weight: 600;
-  cursor: pointer;
-}
-
-.auth-dev__btn:hover {
-  background-color: var(--color-primary-soft);
+  color: var(--color-danger);
+  background-color: var(--color-danger-bg);
 }
 
 .auth-card__footer {

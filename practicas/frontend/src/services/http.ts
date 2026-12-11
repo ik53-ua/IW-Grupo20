@@ -102,7 +102,9 @@ http.interceptors.response.use(
 
     const normalized = normalizeApiError(error)
 
-    if (normalized.status === 401) {
+    // Solo cerramos sesión si el 401 corresponde a una petición autenticada;
+    // un login fallido no debe redirigir ni borrar nada.
+    if (normalized.status === 401 && authStore.isAuthenticated) {
       authStore.clearSession()
       onUnauthorized?.()
     }

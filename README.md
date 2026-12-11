@@ -29,8 +29,8 @@ IW-Grupo20/
 └── practicas/
     ├── backend/               # API REST (FastAPI + SQLAlchemy async)
     │   ├── app/
-    │   │   ├── api/routes/     # Routers HTTP (salud)
-    │   │   ├── core/config.py  # Configuración desde .env
+    │   │   ├── api/routes/     # Routers HTTP (salud, catálogo, autenticación)
+    │   │   ├── core/config.py  # Configuración (.env) y seguridad (JWT/Argon2)
     │   │   ├── db/session.py   # Motor y sesiones de SQLAlchemy + asyncpg
     │   │   ├── db/base.py      # Base declarativa (convención de nombres)
     │   │   ├── models/         # Modelos SQLAlchemy (21 entidades)
@@ -191,6 +191,9 @@ los `.env.example` correspondientes.
 | `POSTGRES_PORT`         | `5432`                                     | Puerto de la base de datos.              |
 | `POSTGRES_DB`           | `modahub`                                  | Nombre de la base de datos.              |
 | `BACKEND_CORS_ORIGINS`   | `["http://localhost:5173","http://127.0.0.1:5173"]` | Orígenes permitidos (JSON).     |
+| `JWT_SECRET_KEY`        | `dev-secret-cambiar-en-produccion`         | Secreto para firmar los JWT.             |
+| `JWT_ALGORITHM`         | `HS256`                                    | Algoritmo de firma.                     |
+| `ACCESS_TOKEN_EXPIRE_MINUTES` | `60`                                 | Caducidad del token de acceso (minutos). |
 
 ### Frontend (`practicas/frontend/.env`)
 
@@ -280,7 +283,9 @@ ORDER BY c.slug;
 ```
 
 Con Vite en marcha puedes ver las prendas de prueba en
-<http://localhost:5173/catalogo>.
+<http://localhost:5173/catalogo> y las imágenes del seed en
+<http://localhost:5173/seed/catalogo/cazadora-cabo.jpg>. Los endpoints de catálogo y
+autenticación ya están disponibles; la interoperabilidad sigue pendiente de su issue.
 
 ---
 
@@ -293,12 +298,37 @@ Con Vite en marcha puedes ver las prendas de prueba en
 | GET    | `/redoc`        | Documentación alternativa (ReDoc).                       |
 | GET    | `/openapi.json` | Esquema OpenAPI de la API.                                |
 | GET    | `/api/health`   | Estado de la API y de la conexión con PostgreSQL.         |
+| POST   | `/api/auth/register` | Crea una cuenta de cliente (email único, contraseña ≥ 8). |
+| POST   | `/api/auth/login` | Valida las credenciales y devuelve un JWT.            |
+| POST   | `/api/auth/logout` | Revoca el JWT actual (requiere autenticación).        |
+| GET    | `/api/auth/me`  | Datos del usuario autenticado (requiere autenticación).   |
 | GET    | `/api/catalogo/destacados` | Prendas destacadas de la portada.           |
 | GET    | `/api/catalogo/filtros` | Opciones de filtrado, categorías y precio máximo. |
 | GET    | `/api/products` | Búsqueda, filtrado, ordenación y paginación del catálogo público. |
 
 `/api/health` devuelve `200` con `status: ok` y `database: ok` si todo funciona, o
 `503` con `status: degraded` y `database: error` si PostgreSQL no responde.
+
+### Autenticación
+
+Las rutas protegidas esperan la cabecera `Authorization: Bearer <token>`. El token se
+obtiene en `/api/auth/login`, se firma con `JWT_SECRET_KEY` (cámbialo fuera de
+desarrollo) y caduca según `ACCESS_TOKEN_EXPIRE_MINUTES`.
+
+- Las contraseñas se almacenan con **Argon2id** (nunca en claro) y deben cumplir la
+  política: mínimo 8 caracteres, una mayúscula, un número y un carácter especial. Se
+  rechazan secuencias fáciles (`1234`, `abcd`), repeticiones (`aaaa`) y palabras comunes
+  (`password`, `admin`, `qwerty`). El formulario de registro muestra los requisitos en
+  tiempo real.
+- El registro público crea siempre cuentas con rol `CLIENTE`; los `ADMIN` salen de los
+  seeds o del backoffice.
+- Los usuarios con `activo = false` no pueden iniciar sesión ni usar un token ya emitido.
+- El logout guarda el `jti` del token en la tabla `token_revocado`, de modo que deja de
+  ser válido aunque aún no haya caducado.
+
+Con los seeds cargados puedes entrar como `admin@modahub.test` o `lucia@modahub.test`
+con la contraseña `ModahubDemo2026!`. En Swagger pulsa **Authorize** e introduce el
+token devuelto por el login.
 
 ### Probar el catálogo público
 
