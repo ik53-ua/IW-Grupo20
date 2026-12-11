@@ -279,9 +279,8 @@ WHERE k.clave_hash = encode(sha256(convert_to('mh_test_iw2026_g20_sandbox', 'UTF
 ORDER BY c.slug;
 ```
 
-Con Vite en marcha también puedes abrir
-<http://localhost:5173/seed/catalogo/cazadora-cabo.jpg>. En esta rama, los endpoints
-de catálogo, autenticación e interoperabilidad están pendientes de sus respectivas issues.
+Con Vite en marcha puedes ver las prendas de prueba en
+<http://localhost:5173/catalogo>.
 
 ---
 
@@ -294,9 +293,39 @@ de catálogo, autenticación e interoperabilidad están pendientes de sus respec
 | GET    | `/redoc`        | Documentación alternativa (ReDoc).                       |
 | GET    | `/openapi.json` | Esquema OpenAPI de la API.                                |
 | GET    | `/api/health`   | Estado de la API y de la conexión con PostgreSQL.         |
+| GET    | `/api/catalogo/destacados` | Prendas destacadas de la portada.           |
+| GET    | `/api/catalogo/filtros` | Opciones de filtrado, categorías y precio máximo. |
+| GET    | `/api/products` | Búsqueda, filtrado, ordenación y paginación del catálogo público. |
 
 `/api/health` devuelve `200` con `status: ok` y `database: ok` si todo funciona, o
 `503` con `status: degraded` y `database: error` si PostgreSQL no responde.
+
+### Probar el catálogo público
+
+Arranca FastAPI y Vite después de aplicar las migraciones y cargar los seeds.
+
+- Abre [el catálogo agrupado por género y categoría](http://localhost:5173/catalogo/mujer?categoria=partes-de-arriba).
+  Con los seeds, la categoría padre incluye la camisa de lino. Cambia la selección a
+  `Camisas` y comprueba las migas de pan, los recuentos y los chips al combinar los filtros.
+- Abre [el catálogo con dos prendas por página](http://localhost:5173/catalogo?limit=2&sort=price_asc).
+  Con los seeds puedes pasar a la segunda página y volver con el historial del navegador.
+- Abre [una búsqueda con una errata](http://localhost:5173/catalogo?q=cazadora+bakero).
+  Aparece la sugerencia «cazadora vaquera» con un resultado y recomendaciones de la portada.
+- En el buscador del catálogo, escribe `cam` para ver el autocompletado, o busca
+  `#DEMO-CAM-001` para comprobar una referencia.
+
+La API acepta `q`, `genero` (por ejemplo `MUJER`), `categoria` y `marca` por
+slug, `talla` por código, `color` y `material` por nombre, `min_price` y
+`max_price` en euros, `sort` (`newest`, `price_asc`, `price_desc`, `name_asc`),
+`page` y `limit` (de 1 a 50, por defecto 12). Puedes repetir un parámetro de
+categoría, marca, talla, color o material para incluir varias opciones del mismo grupo.
+Los grupos se combinan entre sí. Talla y color deben coincidir en la misma variante.
+
+Puedes probar los filtros en Swagger o directamente desde PowerShell:
+
+```powershell
+Invoke-RestMethod 'http://localhost:8000/api/products?genero=MUJER&categoria=partes-de-arriba&talla=S&color=Crudo&max_price=45'
+```
 
 ---
 
