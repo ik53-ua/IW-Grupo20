@@ -3,10 +3,11 @@ import { computed, ref } from 'vue'
 import { RouterLink, useRouter } from 'vue-router'
 import { Heart, ImageOff } from 'lucide-vue-next'
 import { useAuthStore } from '@/stores/auth'
-import type { FeaturedProduct } from '@/types/catalog'
+import type { CatalogProduct } from '@/types/catalog'
 
 const props = defineProps<{
-  product: FeaturedProduct
+  product: CatalogProduct
+  compact?: boolean
 }>()
 
 const router = useRouter()
@@ -42,7 +43,7 @@ function handleWishlistClick() {
 </script>
 
 <template>
-  <article class="product-card">
+  <article class="product-card" :class="{ 'product-card--compact': compact }">
     <div class="product-card__media">
       <RouterLink :to="productRoute" class="product-card__media-link" :aria-label="`Ver ${product.nombre}`">
         <img
@@ -87,7 +88,7 @@ function handleWishlistClick() {
         </RouterLink>
       </h3>
 
-      <p class="product-card__desc">{{ product.descripcion_corta }}</p>
+      <p v-if="!compact" class="product-card__desc">{{ product.descripcion_corta }}</p>
 
       <div class="product-card__footer">
         <div class="product-card__price-group">
@@ -298,6 +299,22 @@ function handleWishlistClick() {
 .product-card__cta:hover {
   background-color: var(--color-primary);
   color: #ffffff;
+}
+
+.product-card--compact .product-card__media {
+  block-size: auto;
+  aspect-ratio: 5 / 4;
+  margin: 8px 8px 0;
+  border-radius: var(--radius-md);
+}
+
+.product-card--compact .product-card__body {
+  gap: 4px;
+  padding: 10px 12px 12px;
+}
+
+.product-card--compact .product-card__cta {
+  padding-inline: 8px;
 }
 
 @media (prefers-reduced-motion: reduce) {
