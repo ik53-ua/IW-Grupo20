@@ -20,6 +20,7 @@ from app.models.catalogo import (
 from app.models.cliente import Carrito, Deseo, LineaCarrito, Resena
 from app.models.enums import EstadoPago, EstadoPedido, RolUsuario
 from app.models.pedido import HistorialEstado, LineaPedido, Pago, Pedido
+from app.models.token_revocado import TokenRevocado
 from app.models.usuario import Direccion, Usuario
 
 __all__ = [
@@ -46,6 +47,7 @@ __all__ = [
     "Resena",
     "RolUsuario",
     "Talla",
+    "TokenRevocado",
     "Usuario",
     "Variante",
 ]

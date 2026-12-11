@@ -45,9 +45,9 @@ const route = useRoute()
 const router = useRouter()
 const authStore = useAuthStore()
 
-function handleLogout() {
-  authStore.clearSession()
+async function handleLogout() {
   emit('close')
+  await authStore.logout()
   router.push({ name: 'admin-login' })
 }
 </script>

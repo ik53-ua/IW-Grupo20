@@ -3,24 +3,37 @@ import { ref } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { Lock, Mail, Shirt } from 'lucide-vue-next'
 import { useAuthStore } from '@/stores/auth'
+import type { ApiError } from '@/types'
 
 const route = useRoute()
 const router = useRouter()
 const authStore = useAuthStore()
 
-const isDev = import.meta.env.DEV
 const email = ref('')
 const password = ref('')
+const loading = ref(false)
+const errorMessage = ref('')
 
-function enterAdminPreview() {
-  authStore.setSession('preview-jwt-admin', {
-    id: 1,
-    nombre: 'Grupo 20 Admin',
-    email: email.value || 'admin@modahub.es',
-    rol: 'ADMIN',
-  })
-  const redirect = typeof route.query.redirect === 'string' ? route.query.redirect : '/admin'
-  router.push(redirect)
+async function handleAdminLogin() {
+  errorMessage.value = ''
+  loading.value = true
+
+  try {
+    const user = await authStore.login(email.value.trim(), password.value)
+
+    if (user.rol !== 'ADMIN') {
+      await authStore.logout()
+      errorMessage.value = 'Esta cuenta no tiene permisos de administrador.'
+      return
+    }
+
+    const redirect = typeof route.query.redirect === 'string' ? route.query.redirect : '/admin'
+    await router.push(redirect)
+  } catch (error) {
+    errorMessage.value = (error as ApiError).message || 'No se pudo iniciar sesión.'
+  } finally {
+    loading.value = false
+  }
 }
 </script>
 
@@ -37,12 +50,18 @@ function enterAdminPreview() {
         Área restringida para administradores de la tienda MODAHUB.
       </p>
 
-      <form class="admin-login__form" @submit.prevent="enterAdminPreview">
+      <form class="admin-login__form" @submit.prevent="handleAdminLogin">
         <label class="admin-login__field">
           <span>Email de administrador</span>
           <div class="admin-login__input">
             <Mail :size="15" aria-hidden="true" />
-            <input v-model="email" type="email" placeholder="admin@modahub.es" autocomplete="email" />
+            <input
+              v-model="email"
+              type="email"
+              placeholder="admin@modahub.es"
+              autocomplete="email"
+              required
+            />
           </div>
         </label>
 
@@ -55,12 +74,15 @@ function enterAdminPreview() {
               type="password"
               placeholder="••••••••"
               autocomplete="current-password"
+              required
             />
           </div>
         </label>
 
-        <button type="submit" class="admin-login__submit">
-          {{ isDev ? 'Entrar al Backoffice (vista previa)' : 'Iniciar sesión' }}
+        <p v-if="errorMessage" class="admin-login__error" role="alert">{{ errorMessage }}</p>
+
+        <button type="submit" class="admin-login__submit" :disabled="loading">
+          {{ loading ? 'Entrando…' : 'Iniciar sesión' }}
         </button>
       </form>
 
@@ -162,8 +184,24 @@ function enterAdminPreview() {
   cursor: pointer;
 }
 
-.admin-login__submit:hover {
+.admin-login__submit:hover:not(:disabled) {
   background-color: var(--color-primary-hover);
+}
+
+.admin-login__submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.admin-login__error {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-danger);
+  background-color: var(--color-danger-bg);
 }
 
 .admin-login__back {

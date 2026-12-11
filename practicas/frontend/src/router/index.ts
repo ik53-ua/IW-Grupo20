@@ -70,7 +70,7 @@ const routes: RouteRecordRaw[] = [
       {
         path: 'registro',
         name: 'register',
-        component: PlaceholderView,
+        component: () => import('@/views/RegisterView.vue'),
         meta: {
           title: 'Registro de Nuevo Cliente',
           description: 'Alta de cuenta con validación de email único y requisitos de contraseña.',
