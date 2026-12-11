@@ -7,7 +7,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse
 
-from app.api.routes import health
+from app.api.routes import catalog, health
 from app.core.config import settings
 from app.db.session import engine
 
@@ -22,10 +22,7 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
 app = FastAPI(
     title=settings.app_name,
     version=settings.app_version,
-    description=(
-        "API de la tienda en línea MODAHUB. Este entorno base expone el endpoint "
-        "de salud usado por el frontend para verificar la conexión con PostgreSQL."
-    ),
+    description="API REST de la tienda en línea de ropa MODAHUB (Grupo 20).",
     docs_url="/docs",
     redoc_url="/redoc",
     openapi_url="/openapi.json",
@@ -41,6 +38,7 @@ app.add_middleware(
 )
 
 app.include_router(health.router, prefix=settings.api_prefix)
+app.include_router(catalog.router, prefix=settings.api_prefix)
 
 
 @app.get("/", include_in_schema=False)

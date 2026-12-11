@@ -18,3 +18,5 @@ export interface NavGenre {
   slug: string
   label: string
 }
+
+export * from './catalog'
